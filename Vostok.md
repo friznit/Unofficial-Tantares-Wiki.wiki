@@ -1,0 +1,27 @@
+The R-7 derived launch vehicle was developed further for the Luna and Vostok programmes.  Designated as 8K72, it launched the first moon probes and the first man (and the first woman) into space in the 1960's.  Vostok-2 (8K72V) used uprated engines and launched the Zenit-2 recon sats throughout the 60's.
+
+8K72 introduces a Blok-E third stage using the RD-0105 engine (Luna and Vostok-L test vehicle), which was replaced by the more reliable RD-0109 engine for Vostok-K and Vostok-2.
+
+8K78 Molniya replaced the third stage with a larger, RD-0108 powered Blok-I and introduced a fourth stage for sending probes beyond earth's orbit.  The product of a rushed development, only two launches succeeded and both of those probes (Venera 1 and Mars 1) subsequently failed en route.  A redeveloped Molniya-M eventually adopted the improved and standardized Soyuz 11A57 core and boosters, and the RD-0110 engine on the upper stage.  It was mostly used to launch Molniya and Oko early warning satellites.
+
+11A57 Voskhod was an 8K78-M Molniya-M without the Blok-L fourth stage.  Voskhod was basically a Vostok crew module redesigned to squeeze two extra crew on board.  11K59 Polyot was essentially the same LV used as a stopgap between the cancelled UR-200 and Tsyklon, and was used to launch the ASAT test vehicle in 1963.
+
+|Launch Vehicle|Boosters|Core Stage|Upper Stage|
+|---|---|---|---|
+|8K72 Luna      |Blok-B, V, G, D RD-107|Blok-A RD-108 |Blok-E RD-0105|
+|8K72K Vostok-K |         |                           |Blok-E RD-0109|
+|8K78 Molniya   |         |                           |Blok-I RD-0108 & Blok-L S1.5400|
+|11A57 Voskhod  |         |                           |Blok-I RD-0108|
+|8K78M Molniya-M|         |                           |Blok-I RD-0110 & Blok-L S1.5400|
+
+### Launch Vehicle
+Note that only the RD-0110 features in the mod.
+
+![front_ Soyuz  Soyuz TMA_2](https://user-images.githubusercontent.com/12999059/72663480-1889c000-39eb-11ea-9e81-4e07eefc45e3.png)
+
+_8K72K Vostok-K_
+
+### Spacecraft
+![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
+
+_Vostok Spacecraft_
