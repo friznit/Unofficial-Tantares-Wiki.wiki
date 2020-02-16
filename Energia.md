@@ -14,6 +14,8 @@ Designed as a heavy lift launch system following cancellation of N-1.
 ### Launch Vehicle
 Energia-Polyus
 
+[Image Placeholder]
+
 ![image](https://user-images.githubusercontent.com/12999059/74605375-82b38480-50bf-11ea-9682-c0f1561fdd36.png)
 
 _Polyus Spacecraft_
