@@ -11,7 +11,6 @@
 
 ### Spacecraft
 - - - -
-* [Polyus](Polyus)
 * [Meteor](Meteor)
 * [Progress](Progress)
 * [Fobos](Fobos)
