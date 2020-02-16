@@ -9,10 +9,6 @@
 * [Energia](Energia)
 * [N1-L3](N1)
 
-### Spacecraft
-- - - -
-* [Progress](Progress)
-
 ### Space Stations
 - - - -
 * [Almaz/TKS](Almaz)
