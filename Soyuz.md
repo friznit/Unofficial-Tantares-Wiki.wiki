@@ -18,4 +18,8 @@ Other variants included:
 
 ![front_ Soyuz  Soyuz TMA_1](https://user-images.githubusercontent.com/12999059/72663482-19225680-39eb-11ea-8f06-cd0946c94ee1.png)
 
-_Soyuz_U_
+_Soyuz-U Launch Vehicle_
+
+![image](https://user-images.githubusercontent.com/12999059/74605346-454ef700-50bf-11ea-8565-218e4299320e.png)
+
+_Soyuz 7K-OK Spacecraft_
