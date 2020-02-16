@@ -11,7 +11,6 @@
 
 ### Spacecraft
 - - - -
-* [Meteor](Meteor)
 * [Progress](Progress)
 * [Fobos](Fobos)
 
