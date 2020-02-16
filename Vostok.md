@@ -25,3 +25,7 @@ _8K72K Vostok-K_
 ![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
 
 _Vostok Spacecraft_
+
+![Meteor](https://user-images.githubusercontent.com/12999059/74605565-2e110900-50c1-11ea-8a47-fad622067ed7.png)
+
+_Meteor Weather Satellite_
