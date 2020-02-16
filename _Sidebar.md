@@ -9,10 +9,17 @@
 * [Energia](Energia)
 * [N1-L3](N1)
 
+### Spacecraft
+- - - -
+* [Polyus](Polyus)
+* [Meteor](Meteor)
+* [Progress](Progress)
+* [Fobos](Fobos)
+
 ### Space Stations
 - - - -
 * [Almaz/TKS](Almaz)
-* [Salyut](Salyut)
+* [Salyut DOS](Salyut)
 * [Mir](Mir)
 * [ISS](ISS)
 
