@@ -4,4 +4,4 @@
 
 ![image](https://user-images.githubusercontent.com/12999059/74605225-0f5d4300-50be-11ea-9c76-5693ecc34c6f.png)
 
-
+Soviet and Russian launch vehicles often acquire a moniker associated with the payload or programme for which they are used. For example, UR-500 came to be known as Proton after the earth observation satellite programme.  In this guide, spacecraft and other payloads are included on the pages alongside the associated launch vehicle.
