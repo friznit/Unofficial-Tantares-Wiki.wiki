@@ -23,3 +23,7 @@ _Soyuz-U Launch Vehicle_
 ![image](https://user-images.githubusercontent.com/12999059/74605346-454ef700-50bf-11ea-8565-218e4299320e.png)
 
 _Soyuz 7K-OK Spacecraft_
+
+![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/74605631-b7284000-50c1-11ea-8f19-3f096951ff7b.png)
+
+_Progress 7K-TG Automated Resupply Vehicle_
