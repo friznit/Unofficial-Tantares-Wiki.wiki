@@ -28,7 +28,7 @@ From top to bottom:
   * Canopus Size 1.5 Aeroshell Fairing
   * Tantares Size 1.5 Fuel Tank B
   * Tantares RD-0110 "Hageugle" Rocket Engine
-*R-7 Core & Boosters
+* R-7 Core & Boosters
   * Castor Size 1.5 T-Decoupler
   * Circinus Size 1.5 Staging plate
   * Tantares Size 1.5 Tank C
