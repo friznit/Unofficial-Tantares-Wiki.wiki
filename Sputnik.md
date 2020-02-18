@@ -7,6 +7,7 @@ Derived from the R-7 Semyorka ICBM, the working parts of this Soviet (and latter
 ### Basic Build Guide
 The core stage and boosters form the basis of all R-7 derived rockets.  Sputnik did not use an upper stage.
 \
+\
 From top to bottom:
 
 <p>
