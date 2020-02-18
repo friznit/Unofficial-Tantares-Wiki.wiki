@@ -14,12 +14,32 @@ The R-7 derived launch vehicle was developed further for the Luna and Vostok pro
 |11A57 Voskhod  |         |                           |Blok-I RD-0108|
 |8K78M Molniya-M|         |                           |Blok-I RD-0110 & Blok-L S1.5400|
 
-### Launch Vehicle
-Note that only the RD-0110 features in the mod.
+### Basic Build Guide
+Note that only the RD-0110 features in the mod, so it substitutes for all upper stage engines here.  The core and boosters are identical to the Sputnik build.
+\
+\
+From top to bottom:
 
-![front_ Soyuz  Soyuz TMA_2](https://user-images.githubusercontent.com/12999059/72663480-1889c000-39eb-11ea-9e81-4e07eefc45e3.png)
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/72663480-1889c000-39eb-11ea-9e81-4e07eefc45e3.png" _8K72K Vostok-K_ align="right" />
+</p>
 
-_8K72K Vostok-K_
+* Blok E Upper Stage (_not sure if this is correct - any info on Blok E vs Blok I vs Blok L?_)
+  * Canopus Size 1.5 Aeroshell Fairing
+  * Tantares Size 1.5 Fuel Tank B
+  * Tantares RD-0110 "Hageugle" Rocket Engine
+*R-7 Core & Boosters
+  * Castor Size 1.5 T-Decoupler
+  * Circinus Size 1.5 Staging plate
+  * Tantares Size 1.5 Tank C
+  * Tantares Size 1.5 to 1 Adapter Tank D
+  * Tantares  Size 1 Fuel Tank D
+  * Tantares RD-108 "Litensegl" Rocket Engine
+  * 4x boosters in radial symmetry:
+    * Stock Radial Decoupler
+    * Tantares Size 1.5 Booster Fuel Tank A
+    * Tantares RD-107 "Hagehval" Rocket Engine
+    * Canopus Basic Fin A
 
 ### Spacecraft
 ![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
