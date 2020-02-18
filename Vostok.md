@@ -20,11 +20,13 @@ Note that only the RD-0110 features in the mod, so it substitutes for all upper 
 \
 From top to bottom:
 
+(_Note: not sure if upper stage is correct - any info on Blok E vs Blok I vs Blok L builds?_)
+
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/72663480-1889c000-39eb-11ea-9e81-4e07eefc45e3.png" _8K72K Vostok-K_ align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/72663480-1889c000-39eb-11ea-9e81-4e07eefc45e3.png" align="right" />
 </p>
 
-* Blok E Upper Stage (_not sure if this is correct - any info on Blok E vs Blok I vs Blok L?_)
+* Blok E Upper Stage
   * Canopus Size 1.5 Aeroshell Fairing
   * Tantares Size 1.5 Fuel Tank B
   * Tantares RD-0110 "Hageugle" Rocket Engine
