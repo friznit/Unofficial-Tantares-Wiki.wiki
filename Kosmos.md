@@ -2,7 +2,7 @@ Derived from R-12 and R-14 missiles, the Kosmos family of carrier rockets made o
 
 |Launch Vehicle|Boosters|Core Stage|Upper Stage|Remarks|
 |---|---|---|---|---|
-|11K63 Kosmos-2M|         | Kosmos A-1; RD-214 | Kosmos A-2; RD-119 |  |
+|11K63 Kosmos-2I|         | Kosmos A-1; RD-214 | Kosmos A-2; RD-119 |  |
 |11K65M Kosmos-3M|        | Kosmos-1; RD-216   | Kosmos-2; 11D49    |  |
 
 ![front_ Kosmos  Kosmos 2I_1](https://user-images.githubusercontent.com/12999059/74783763-44c08700-529e-11ea-8349-76d0e8acaa16.png)
