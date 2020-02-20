@@ -1,11 +1,9 @@
-Derived from R-12 and R-14 missiles.
+Derived from R-12 and R-14 missiles, the Kosmos family of carrier rockets made over 700 launches between 1961 and 2010.  Kosmos-2I was the first operational variant, replaced by the modernised Kosmos-2M in 1965.  Kosmos-1 (confusingly named) was a prototype medium carrier vehicle derived from the R-14 missile and operationalised as the Kosmos-3 and later 3M, which saw over 420 successful launches.
 
 |Launch Vehicle|Boosters|Core Stage|Upper Stage|Remarks|
 |---|---|---|---|---|
-|Kosmos-2I   |         |    |       |  |
-|Kosmos-1    |         |    |       |  |
-|Kosmos-2M   |         |    |       |  |
-|Kosmos-3/3M |         |    |       |  |
+|11K63 Kosmos-2M|         | Kosmos A-1; RD-214 | Kosmos A-2; RD-119 |  |
+|11K65M Kosmos-3M|        | Kosmos-1; RD-216   | Kosmos-2; 11D49    |  |
 
 ![front_ Kosmos  Kosmos 2I_1](https://user-images.githubusercontent.com/12999059/74783763-44c08700-529e-11ea-8349-76d0e8acaa16.png)
 
