@@ -22,6 +22,7 @@ _Soyuz-U_ from top to bottom:
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/72663482-19225680-39eb-11ea-8f06-cd0946c94ee1.png" align="right" />
 </p>
+
 * Fregat
 * Castor Size 1 Decoupler
 * Blok I Upper Stage
