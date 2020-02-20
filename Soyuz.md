@@ -16,7 +16,32 @@ Other variants included:
 
 *RD-117/8 is a variant of 107/108
 
-![front_ Soyuz  Soyuz TMA_1](https://user-images.githubusercontent.com/12999059/72663482-19225680-39eb-11ea-8f06-cd0946c94ee1.png)
+### Basic Build Guide
+\
+\
+From top to bottom:
+
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/72663482-19225680-39eb-11ea-8f06-cd0946c94ee1.png" align="right" />
+</p>
+
+* Blok I Upper Stage
+  * Canopus Size 1.5 Aeroshell Fairing
+  * Tantares Size 1.5 Fuel Tank B
+_**  * Tantares Size 1.5 Fuel Tank XXX**_
+  * Tantares RD-0110 "Hageugle" Rocket Engine
+* R-7 Core & Boosters
+  * Castor Size 1.5 T-Decoupler
+  * Circinus Size 1.5 Staging plate
+  * Tantares Size 1.5 Tank C
+  * Tantares Size 1.5 to 1 Adapter Tank D
+  * Tantares  Size 1 Fuel Tank D
+  * Tantares RD-108 "Litensegl" Rocket Engine
+  * 4x boosters in radial symmetry:
+    * Stock Radial Decoupler
+    * Tantares Size 1.5 Booster Fuel Tank A
+    * Tantares RD-107 "Hagehval" Rocket Engine
+    * Canopus Basic Fin A
 
 _Soyuz-U Launch Vehicle_
 
