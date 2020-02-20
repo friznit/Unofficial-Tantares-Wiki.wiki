@@ -54,9 +54,9 @@ Soviet and Russian launch vehicles often acquire a moniker associated with the p
 
 ### Kosmos
 Derived from R-12 and R-14 missiles
-* Kosmos-2I (R-12 1961-67) - First variant
-* Kosmos-1 (R-14 1964-65) - Interim replaced by Kosmos-3
-* Kosmos-2M (R-12) - ?
+* Kosmos-2I (R-12 1961-65) - First variant
+* Kosmos-1 (R-14 1964-65) - Interim prototype replaced by Kosmos-3
+* Kosmos-2M (R-12 1965-67) - Modernised 2I
 * Kosmos-3/3M (R-14 1966-2010)
 
 ### Proton
