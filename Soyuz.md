@@ -44,7 +44,7 @@ _Soyuz-U_ from top to bottom:
 
 ![Soyuz-7K-T](https://user-images.githubusercontent.com/12999059/75030753-b49c6080-549c-11ea-95b6-a10c41c23a81.png)
 
-_Soyuz 7K-T Spacecraft (Soyuz-U LV)
+_Soyuz 7K-T Spacecraft (Soyuz-U LV)_
 
 ![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/74605631-b7284000-50c1-11ea-8f19-3f096951ff7b.png)
 
