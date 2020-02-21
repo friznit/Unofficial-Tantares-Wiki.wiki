@@ -55,4 +55,4 @@ _Vostok Spacecraft_
 
 ![Meteor](https://user-images.githubusercontent.com/12999059/74605565-2e110900-50c1-11ea-8a47-fad622067ed7.png)
 
-_Meteor-1 Weather Satellite_
+_Meteor-1 Weather Satellite launched on Vostok-2M_
