@@ -10,6 +10,7 @@ Tags:
 ### Basic Build Guide
 
 |Kosmos-2I|Kosmos-3M|
+|---|---|
 |* Canopus Size 0.5 Aeroshell|* Canopus Size 1 Aeroshell|
 |* Chara Size 0.5 Fuel Tank A|* Corvus Size 1 Fuel Tank B|
 |* Chara Size 0.5 Fuel Tank B|*   |
