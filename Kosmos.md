@@ -8,6 +8,7 @@ Tags:
 |11K65M Kosmos-3M|        | Kosmos-1; RD-216   | Kosmos-2; 11D49    |  |
 
 ### Basic Build Guide
+* Extra tanks are available to tailor the rocket to a specific mission profile.
 
 |Kosmos-2I|Kosmos-3M|
 |---|---|
