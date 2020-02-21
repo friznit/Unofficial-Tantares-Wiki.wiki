@@ -9,7 +9,7 @@ Originally built as a liquid rocket booster for Energia, Zenit is a standalone m
 ### Launch Vehicle
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/75033454-dac4ff00-54a2-11ea-99aa-121def9447ac.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/75033541-1069e800-54a3-11ea-9af5-0450b56e814b.png" align="right" />
 </p>
 
 * LR-5BA Fairing Base
