@@ -10,16 +10,16 @@ The R-7 derived launch vehicle was developed further for the Luna and Vostok pro
 |---|---|---|---|
 |8K72 Luna      |Blok-B, V, G, D RD-107|Blok-A RD-108 |Blok-E RD-0105|
 |8K72K Vostok-K |         |                           |Blok-E RD-0109|
-|8K78 Molniya   |         |                           |Blok-I RD-0108 & Blok-L S1.5400|
 |11A57 Voskhod  |         |                           |Blok-I RD-0108|
 |8K78M Molniya-M|         |                           |Blok-I RD-0110 & Blok-L S1.5400|
 
 ### Basic Build Guide
-Note that only the RD-0110 features in the mod, so it substitutes for all upper stage engines here.  The core and boosters are identical to the Sputnik build.
+* The core and boosters are identical to the Sputnik build.
+* Note that only the RD-0110 features in the mod, so it substitutes for all upper stage engines here.
+* S1.5400 does not feature in the mod but any small vacuum engine can be substituted for Blok-L upper stage.
 \
 \
 _11A57 Voskhod_ from top to bottom:
-(_Note: not sure if upper stage is correct - any info on Blok E vs Blok I vs Blok L builds?_)
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/72663480-1889c000-39eb-11ea-9e81-4e07eefc45e3.png" align="right" />
