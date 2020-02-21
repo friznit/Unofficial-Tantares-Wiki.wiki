@@ -51,8 +51,8 @@ From top to bottom:
 ### Spacecraft
 ![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
 
-_Vostok Spacecraft_
+_Vostok Spacecraft (Vostok-K LV)_
 
 ![Meteor](https://user-images.githubusercontent.com/12999059/74605565-2e110900-50c1-11ea-8a47-fad622067ed7.png)
 
-_Meteor-1 Weather Satellite launched on Vostok-2M_
+_Meteor-1 Weather Satellite (Vostok-2M LV)_
