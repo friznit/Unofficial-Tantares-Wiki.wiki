@@ -44,7 +44,7 @@ _Soyuz-U_ from top to bottom:
 
 _Soyuz-U Launch Vehicle_
 
-![image](https://user-images.githubusercontent.com/12999059/74605346-454ef700-50bf-11ea-8565-218e4299320e.png)
+![Soyuz-7K-OK](https://user-images.githubusercontent.com/12999059/75024861-160b0200-5492-11ea-8c92-715e9ed31304.png)
 
 _Soyuz 7K-OK Spacecraft_
 
