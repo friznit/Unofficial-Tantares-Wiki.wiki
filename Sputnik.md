@@ -2,7 +2,7 @@ Derived from the R-7 Semyorka ICBM, the working parts of this Soviet (and latter
 
 |Launch Vehicle|Boosters|Core Stage|Upper Stage|
 |---|---|---|---|
-|Sputnik 8K71PS|Blok-B, V, G, D RD-107|Blok-A RD-108|    |
+|8K71PS Sputnik|Blok-B, V, G, D RD-107|Blok-A RD-108|    |
 
 ### Basic Build Guide
 The core stage and boosters form the basis of all R-7 derived rockets.  Sputnik did not use an upper stage.
