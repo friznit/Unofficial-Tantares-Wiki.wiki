@@ -1,9 +1,26 @@
 Derived from R-12 and R-14 missiles, the Kosmos family of carrier rockets made over 700 launches between 1961 and 2010.  Kosmos-2I was the first operational variant, replaced by the modernised Kosmos-2M in 1965.  Kosmos-1 (confusingly named) was a prototype medium carrier vehicle derived from the R-14 missile and operationalised as the Kosmos-3 and later 3M, which saw over 420 successful launches.
 
+Tags: 
+
 |Launch Vehicle|Boosters|Core Stage|Upper Stage|Remarks|
 |---|---|---|---|---|
 |11K63 Kosmos-2I|         | Kosmos A-1; RD-214 | Kosmos A-2; RD-119 |  |
 |11K65M Kosmos-3M|        | Kosmos-1; RD-216   | Kosmos-2; 11D49    |  |
+
+### Basic Build Guide
+
+**Kosmos-2I**
+* Canopus Size 0.5 Aeroshell
+* Chara Size 0.5 Fuel Tank A
+* Chara Size 0.5 Fuel Tank B
+* Chara RD-119 "Halefjaer" Rocket Engine
+* Chara Size 0.5 Decoupler
+* Chara Size 0.5 Fuel Tank D
+* Chara RD-214 "Fjaer" Rocket Enginer
+* Canopus Basic Fin A (4x Symmetry)
+
+Kosmos-3M
+
 
 ![front_ Kosmos  Kosmos 2I_1](https://user-images.githubusercontent.com/12999059/74783763-44c08700-529e-11ea-8349-76d0e8acaa16.png)
 
