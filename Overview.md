@@ -9,16 +9,16 @@
 * Orel (Oryol) - Formerly Federation/PPTS, Roscosmos next gen crewed spacecraft in development
 
 ### Soyuz Spacecraft
-* A/7K - _Proposal for A-B-V (7K-9K-11K) circumlunar concept. EOR 7K CSM + 9K EDS + 11K tanker._
-* 7K-OK (Salyut page) - First gen; Salyut ferry.  Bent solar panels and Igla docking system.
-* 7K-L1 "Zond" (Proton page) - lunar flybys.  Orbital module replaced by support cone & Ae.
-* 7K-L3 LOK (N1 page) - moon landings mother ship.
+* _A/7K - Proposal for A-B-V (7K-9K-11K) circumlunar concept. EOR 7K CSM + 9K EDS + 11K tanker._
+* 7K-OK (**Salyut page**) - First gen; Salyut ferry.  Bent solar panels and Igla docking system.
+* 7K-L1 "Zond" (**Proton page**) - lunar flybys.  Orbital module replaced by support cone & Ae.
+* 7K-L3 LOK (**N1 page**) - moon landings mother ship.
 * _7K-OKS (aka 7KT-OK) - designed for station flights.  Probe & drogue docking system.  3 crew; bad things happened._
 * 7K-T - Second gen ferry; no solar panels; 2 large whip Ae.  Crew reduced to 2 to make room for enhanced safety & life support after OKS disaster.
 * 7K-TM - Apollo-Soyuz test project.  Straight solar panels; APAS docking port.
 * 7K-VI "Zvezda"- Military Soyuz; forward docking for Almaz
 * T - Third gen transport derived from 7K-TM; 3 crew (with suits!); straight solar panels.
-* TM (also TMA / TMA-M) - Fourth gen (not to be confused with 7K-TM).
+* TM (also TMA / TMA-M) (**Soyuz Page**) - Fourth gen (not to be confused with 7K-TM).
 * _7K-MS (Soyuz-FG LV) - antennae and thruster placement varies from TMA but otherwise similar._
 
 ### Space Stations
