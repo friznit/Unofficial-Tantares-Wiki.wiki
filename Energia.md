@@ -1,20 +1,60 @@
-Designed as a heavy lift launch system following cancellation of N-1.
+Designed as a heavy lift launch system following cancellation of N-1, Energia used four Zenit strap-on liquid rocket boosters on a core stage powered by four RD-0120, fuelled by LH2/LOX.  Its first payload was a Polyus prototype orbital weapons platform, which reused the "Zarya" Functional Cargo Block derived from TKS spacecraft as an engine section (and would later form the first module of ISS).
 
-* Energia (K-1 / SL-17) S1 4x RD-0120; 4x Zenit LRB (RD-170)
-* Energia-Polyus (1987) Polyus orbital weapons platform using a re-purposed "Zarya" FGB as an upper stage (Successful lithobraking test).
-* Energia-Buran (1988) One successful launch of an uncrewed Buran shuttle.
-* Energia M Concept (1993). S1 1x RD-0120, 2x LFB. Designed to replace Proton, lost to Angara.
-* Energia II (Uragan) Concept. Fully reusable with wings on everything.
-* Vulkan-Hercules Concept. S1 4x RD-0120 8x LFB; S2 Energia-M Core.
+Energia was also used to lift the first and only Buran space shuttle into orbit before it was retired.  Other concepts include the Energia-M, which was designed to replace Proton but lost out to competition from the Angara rocket.  Energia II (Uragan) was a proposal for a fully recoverable heavy lifter which could re-enter and glide to landing.  Vulkan-Hercules was a massive beast with eight Zenit boosters around an Energia-M core.
 
 |Launch Vehicle|Boosters|Core Stage|Upper Stage|
 |---|---|---|---|
-|Energia-Polyus | 4x Zenit LRB  | 4x RD-0120 | Zarya FGB |
+| 11K25 Energia-Polyus | 4x Zenit LRB | 4x RD-0120 | Polyus / Zarya FGB |
+| Energia-M | 2x Zenit LRB  | 1x RD-0120 |  |
+| Vulkan-Hercules | 8x Zenit LRB | 1x RD-0120 |  |
 
-### Launch Vehicle
-[Image Placeholder]
-_Energia-Polyus_
+### Basic Build Guide
+* In theory the core should be LH2/LOX fuelled.  Stock LF/Ox is denser and TWR may suffer, so it may be necessary to adjust the fuel load.
+* Polyus is mounted upside down with a fairing covering the functional control block
 
-![image](https://user-images.githubusercontent.com/12999059/74605375-82b38480-50bf-11ea-9682-c0f1561fdd36.png)
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/75047928-91cf7380-54bf-11ea-92b1-328bf20b7270.png" align="right" />
+</p>
 
-_Polyus Spacecraft_
+* R-5760 Fuel Tank
+* R-36864 Fuel Tank
+* R-EM1 Engine Mount
+* 4x R-0120 "Snofonn" Rocket Engines
+* 4x Zenit Boosters (radially mounted)
+  * Hydraulic Detachment Manifold
+  * H-N20 Aerodynamic Nose Cone
+  * H-5760 Fuel Tank
+  * H-R171 "Lynnedsiag" Rocket Engine
+
+![front_Polyus_1](https://user-images.githubusercontent.com/12999059/75047952-9eec6280-54bf-11ea-8a19-c56796cbe027.png)
+
+* Zarya FGB
+  * Eridani DM2 Docking Port
+  * Aquila 93-A Node with 4x Node Caps
+  * Eridani 8E4 Power Bank
+  * Aquila 18-B2 Crew Compartment B
+  * Aquila RFT-D2 Fuel Tank (in 4x Symmetry)
+  * Eridani ZA2 1x4 Solar Array (in 2x Symmetry)
+  * Vega OE2 "Spion" Rocket Engines (in 2x Symmetry)
+  * Aquila Size 2 to Size 1.5 Adapter
+  * Aquila ACU-25 Autonomouse Control Unit
+* Polyus Spacecraft
+  * Rotanev 25A "Spordress" Control Core
+  * Rotanev 25-A1 Crew Compartment A
+  * Rotanev 25-A2 Crew Compartment B
+  * Rotanev Size 2 Battery Module A
+  * Rotanev Size 2 Structural Fuselage B
+  * Rotanev Size 2 Battery Module B
+  * Rotanev Size 2 Aeroshell B
+  * Rotanev Size 1.5 Structural Cap
+  * Rotanev RCS Block B (2x Radially mounted about half way up)
+  * Rotanev Fuel Tanks (2x Radially mounted towards the front)
+    * Rotanev Size 0.5 Nose Cone B
+    * Rotanev Size 0.5 Fuel Tank B
+    * Rotanev Size 0.5 Fuel Tank B
+    * Rotanev Size 0.5 Structural Cap
+  * RCS, Antennae and other greebles placed as desired
+
+![front_Energia-M_1](https://user-images.githubusercontent.com/12999059/75047932-9562fa80-54bf-11ea-80fd-217e51aa5bd4.png)
+
+_Energia-M_
