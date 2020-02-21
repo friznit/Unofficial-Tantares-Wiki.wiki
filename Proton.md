@@ -1,25 +1,28 @@
-Formally designated the UR-500 (Universal Rocket 500) and renamed from association with regular payload of Proton earth observation satellites, the two stage launch vehicle has been the medium-lift workhorse of the Soviet and Russian space programs for over forty years.  Proton-K/D-2 is the four stage version for Mars probes.  Proton-M is an improved Proton-K.
+Formally designated the UR-500 (Universal Rocket 500) and renamed from association with regular payload of Proton earth observation satellites, the two stage launch vehicle has been the medium-lift workhorse of the Soviet and Russian space programs for over forty years.  Proton-K was used extensively to launch Salyut, Mir and ISS modules.  Proton-M is an improved Proton-K.
 
 
 |Launch Vehicle|Boosters|Core Stage|Upper Stage|
 |---|---|---|---|
-|Proton      |         |                           |               |
-|Proton-K    |         |                           | Blok-D        |
-|Proton-M    |         |                           | Briz-M        |
+|8K82 Proton      |         |                           |               |
+|8K82K Proton-K   |         |                           | _Blok-D_      |
+|8K82KM Proton-M  |         |                           | _Briz-M_      |
 
+### Basic Build Guide
+A-RS12 is an alternative 4-engine "light" version of the Proton main engine stack.
 
-### Launch Vehicle
-Proton-K
-
-### Spacecraft
-* Lunar 15/17
-* Fobos 1F
-* Salyut, Mir & ISS modules
+* LR-5BA Fairing Base
+* A-L31 Propellant Tank
+* A-RS31 "Duskregn" Rocket Motor
+* Castor Size 2 Decoupler
+* A-L21 Propellant Tank
+* A-RS21 "Regn" Rocket Engine
+* Castor Size 2 Decoupler
+* A-RS11 "Tordenvaer" Rocket Engine
 
 ![Proton](https://user-images.githubusercontent.com/12999059/74605305-da052500-50be-11ea-958c-2de4a802ffd4.png)
 
-_Proton_
+_Proton-K_
 
 ![image](https://user-images.githubusercontent.com/12999059/74605312-f3a66c80-50be-11ea-9407-62a1630524f9.png)
 
-_Fobos_
+_Fobos 1F_
