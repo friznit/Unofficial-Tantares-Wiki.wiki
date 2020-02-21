@@ -4,7 +4,7 @@
 * [Vostok](Vostok)
 * [Soyuz](Soyuz)
 * [Kosmos](Kosmos)
-* [UR-500 Proton](Proton)
+* [Proton](Proton)
 * [Zenit](Zenit)
 * [Energia](Energia)
 * [N1-L3](N1)
