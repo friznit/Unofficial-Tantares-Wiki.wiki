@@ -16,6 +16,7 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 <IMG SRC="https://user-images.githubusercontent.com/12999059/75047928-91cf7380-54bf-11ea-92b1-328bf20b7270.png" align="right" />
 </p>
 
+**Energia Launch Vehicle**
 * R-5760 Fuel Tank
 * R-36864 Fuel Tank
 * R-EM1 Engine Mount
@@ -26,8 +27,7 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
   * H-5760 Fuel Tank
   * H-R171 "Lynnedsiag" Rocket Engine
 
-![front_Polyus_1](https://user-images.githubusercontent.com/12999059/75047952-9eec6280-54bf-11ea-8a19-c56796cbe027.png)
-
+**Polyus Spacecraft**
 * Zarya FGB
   * Eridani DM2 Docking Port
   * Aquila 93-A Node with 4x Node Caps
@@ -38,7 +38,7 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
   * Vega OE2 "Spion" Rocket Engines (in 2x Symmetry)
   * Aquila Size 2 to Size 1.5 Adapter
   * Aquila ACU-25 Autonomouse Control Unit
-* Polyus Spacecraft
+* Habitation Segment
   * Rotanev 25A "Spordress" Control Core
   * Rotanev 25-A1 Crew Compartment A
   * Rotanev 25-A2 Crew Compartment B
@@ -54,6 +54,8 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
     * Rotanev Size 0.5 Fuel Tank B
     * Rotanev Size 0.5 Structural Cap
   * RCS, Antennae and other greebles placed as desired
+
+![front_Polyus_1](https://user-images.githubusercontent.com/12999059/75047952-9eec6280-54bf-11ea-8a19-c56796cbe027.png)
 
 ![front_Energia-M_1](https://user-images.githubusercontent.com/12999059/75047932-9562fa80-54bf-11ea-80fd-217e51aa5bd4.png)
 
