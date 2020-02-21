@@ -19,14 +19,20 @@ The R-7 derived launch vehicle was developed further for the Luna and Vostok pro
 * S1.5400 does not feature in the mod but any small vacuum engine can be substituted for Blok-L upper stage.
 \
 \
-_11A57 Voskhod_ from top to bottom:
+From top to bottom:
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/72663480-1889c000-39eb-11ea-9e81-4e07eefc45e3.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/75023742-376aee80-5490-11ea-93fb-7be0fb3af3f9.png" align="right" />
 </p>
 
-* Blok E Upper Stage
+* Blok E Upper Stage (Luna & Vostok)
+  * A-USF01 Fuel Tank
+  * A-109 "Brannteemmet" Rocket Engine
+  * A-109V "Gnisttemmet" Vernier Engines (in 4x symmetry)
+* Blok I Upper Stage (Voskhod & Molniya)
   * Canopus Size 1.5 Aeroshell Fairing
+  * Dorado Liquid Fuel Vent (on side of Tank A)
+  * Tantares Size 1.5 Fuel Tank A
   * Tantares Size 1.5 Fuel Tank B
   * Tantares RD-0110 "Hageugle" Rocket Engine
 * R-7 Core & Boosters
