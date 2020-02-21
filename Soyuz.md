@@ -48,4 +48,4 @@ _Soyuz 7K-T Spacecraft (Soyuz-U LV)
 
 ![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/74605631-b7284000-50c1-11ea-8f19-3f096951ff7b.png)
 
-_Progress 7K-TG Automated Resupply Vehicle_
+_Progress 7K-TG Automated Resupply Vehicle (Soyuz-U LV)_
