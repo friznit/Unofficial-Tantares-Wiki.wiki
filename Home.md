@@ -8,4 +8,4 @@ Soviet and Russian launch vehicles often acquire a moniker associated with the p
 
 Colouring is often subjective.  Many reference pictures are poor quality black & white and colour images that do exist are often over-exposed or faded, which can be misleading.  However, green, white and black seem to feature heavily as the colouring of choice in both Soviet, and latterly Russian and Ukrainian space programmes.
 
-![image](https://user-images.githubusercontent.com/12999059/75047715-271e3800-54bf-11ea-8788-a9ad68b3b55e.png)
+![image](https://user-images.githubusercontent.com/12999059/75047767-4026e900-54bf-11ea-9ece-fa036f466935.png)
