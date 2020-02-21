@@ -12,8 +12,8 @@ Tags:
 |Kosmos-2I|Kosmos-3M|
 |---|---|
 |Canopus Size 0.5 Aeroshell|Canopus Size 1 Aeroshell|
-|Chara Size 0.5 Fuel Tank A|Corvus Size 1 Fuel Tank B|
-|Chara Size 0.5 Fuel Tank B| |
+|Chara Size 0.5 Fuel Tank A||
+|Chara Size 0.5 Fuel Tank B|Corvus Size 1 Fuel Tank B|
 |Chara RD-119 "Halefjaer" Rocket Engine|Corvus DU-49 "Eremittkreps" Rocket Engine|
 |Chara Size 0.5 Decoupler|Chara Size 1 Decoupler|
 |Chara Size 0.5 Fuel Tank D|Corvus Size 1 Fuel Tank D|
