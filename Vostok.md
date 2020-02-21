@@ -15,7 +15,7 @@ The R-7 derived launch vehicle was developed further for the Luna and Vostok pro
 
 ### Basic Build Guide
 * The core and boosters are identical to the Sputnik build.
-* Note that only the RD-0110 features in the mod, so it substitutes for the RD-0108 here.
+* The earlier RD-0105 and RD-0108 engines do not feature in the mod, so all builds use RD-0109 & RD-0110.
 * S1.5400 does not feature in the mod but any small vacuum engine can be substituted for Blok-L upper stage.
 \
 \
