@@ -3,7 +3,7 @@
 * [Sputnik](Sputnik)
 * [Vostok](Vostok)
 * [Soyuz](Soyuz)
-* [R-12/R-14 Kosmos](Kosmos)
+* [Kosmos](Kosmos)
 * [UR-500 Proton](Proton)
 * [Zenit](Zenit)
 * [Energia](Energia)
