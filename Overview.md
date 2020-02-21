@@ -35,6 +35,7 @@
 * Sputnik 1-3 - First satellites (1957-60).  Many other satellites designated as "Sputnik" by the West
 * Kosmos (1962-) - Common name for Earth orbiting (mostly) military satellites.  Also probes that failed TLI redesignated as Kosmos
 * Elektron (1964) - Particle physics; Vostok-K LV
+* Meteor (1964) - Weather; Vostok-2M
 * Proton (1965) - Earth observation
 * Molniya (1965) - Military & communications
 * Luna - Mun lander attempt
