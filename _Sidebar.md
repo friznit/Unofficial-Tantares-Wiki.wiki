@@ -1,7 +1,7 @@
 ### Launch Vehicles
 - - - -
 * [Sputnik](Sputnik)
-* [Vostok](Vostok & Other R-7)
+* [Vostok](Vostok)
 * [Soyuz](Soyuz)
 * [Kosmos](Kosmos)
 * [Proton](Proton)
