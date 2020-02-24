@@ -26,6 +26,6 @@ _Proton-K_
 
 _Fobos 1F_
 
-https://user-images.githubusercontent.com/12999059/74365795-aed0bc00-4dc6-11ea-83f6-dbc14fdb324c.png
+![image](https://user-images.githubusercontent.com/12999059/74365795-aed0bc00-4dc6-11ea-83f6-dbc14fdb324c.png)
 
-_7K-L1 "Zond"
+_7K-L1 "Zond"_
