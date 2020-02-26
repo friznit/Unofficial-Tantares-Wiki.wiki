@@ -10,7 +10,7 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 
 ### Basic Build Guide
 * In theory the core should be LH2/LOX fuelled.  Stock LF/Ox is denser and TWR may suffer, so it may be necessary to adjust the fuel load.
-* Polyus is mounted upside down with a fairing covering the functional control block
+* Polyus is mounted upside down with a fairing covering the functional cargo block
 * If the Polyus won't radially attach to the body of Energia, nudge a small structural girder into the side to use as an anchor point.
 
 <p>
