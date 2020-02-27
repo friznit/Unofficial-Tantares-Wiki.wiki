@@ -1,3 +1,6 @@
+Following the success of the Salyut programme, the Mir space station was assembled and operated in low orbit for 15 years. 
+ Proton-K was used to launch all modules except for the docking module, which was installed by US Space Shuttle STS-74.
+
 ![1 Mir Core Module](https://user-images.githubusercontent.com/12999059/75485542-c7ce9500-59a2-11ea-8f32-b884199f7f1f.png)
 ![2 Mir Kvant-1](https://user-images.githubusercontent.com/12999059/75485547-c9985880-59a2-11ea-9a83-8e2824c283a0.png)
 ![3 Mir Kvant-2](https://user-images.githubusercontent.com/12999059/75485552-cb621c00-59a2-11ea-838c-90be272cd237.png)
