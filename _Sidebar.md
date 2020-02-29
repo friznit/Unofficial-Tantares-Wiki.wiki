@@ -19,7 +19,6 @@
 ### Spacecraft
 - - - -
 * [Crew Modules](Crew-Modules)
-* [TKS](TKS)
 * [Landers](Landers)
 * [Resupply Vehicles](Resupply-Vehicles)
 
