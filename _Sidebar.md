@@ -18,11 +18,10 @@
 
 ### Spacecraft
 - - - -
-* [Vostok](Vostok)
-* [Soyuz](Soyuz)
+* [Crew Modules](Crew Modules)
 * [TKS](TKS)
-* [Progress](Progress)
-* [LK](LK)
+* [Landers](Landers)
+* [Autonomous Resupply Vehicles](ARV)
 
 ### Other (Non Tantares)
 - - - -
