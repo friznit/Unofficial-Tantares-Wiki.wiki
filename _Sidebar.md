@@ -11,10 +11,18 @@
 
 ### Space Stations
 - - - -
-* [Almaz/TKS](Almaz)
+* [Almaz OPS](Almaz)
 * [Salyut DOS](Salyut)
 * [Mir](Mir)
 * [ISS](ISS)
+
+### Spacecraft
+- - - -
+* [Vostok](Vostok)
+* [Soyuz](Soyuz)
+* [TKS](TKS)
+* [Progress](Progress)
+* [LK](LK)
 
 ### Other (Non Tantares)
 - - - -
