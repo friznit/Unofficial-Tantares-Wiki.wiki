@@ -21,7 +21,7 @@
 * [Crew Modules](Crew-Modules)
 * [TKS](TKS)
 * [Landers](Landers)
-* [Autonomous Resupply Vehicles](ARV)
+* [Resupply Vehicles](Resupply-Vehicles)
 
 ### Other (Non Tantares)
 - - - -
