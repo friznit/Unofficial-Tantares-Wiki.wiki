@@ -17,7 +17,7 @@ The L3 was a single crewed lander launched on the N1 rocket with a mission profi
 * Aquarius Size 1.5 Fuselage A
 * Add RCS, Monoprop Tanks, Antennae, Experiments & Batteries as required
 
-**Booster Stage (Example)**
+**Injection Stage**
 * Castor Size 1.5 T-Decoupler
 * Aquarius Size 1.5 Service Module A
 * Aquarius Size 1.5 Service Module B
