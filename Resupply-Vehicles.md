@@ -6,3 +6,7 @@ Transportniy Korabl Snabzheniya (Transport Supply Craft) was designed for both c
 ![front_TKS_1](https://user-images.githubusercontent.com/12999059/75611452-8e1c9c00-5b12-11ea-8df9-fe8269b13d89.png)
 
 _TKS_
+
+![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/76124128-ead7f500-5ff1-11ea-8eae-4e176ff9fda0.png)
+
+_Progress 7K-TG_
