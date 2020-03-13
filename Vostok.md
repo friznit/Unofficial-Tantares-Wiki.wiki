@@ -56,10 +56,10 @@ _Meteor-1 Weather Satellite (Vostok-2M LV)_
 ### Vostok-K Alternative Builds
 ![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
 
-The 8K72K Vostok-K tapers in slightly towards the top of the core stage to match the diameter of the Blok-E and Vostok spacecraft.  Tantares sticks strictly to standard KSP part sizes so the adapter parts taper from 1.875 to 1.25.
+The 8K72K Vostok-K tapers in slightly towards the top of the core stage to match the diameter of the Blok-E and Vostok spacecraft.  Tantares sticks strictly to standard KSP part sizes so the adapter parts taper from 1.875 to 1.25 and the Vostok spacecraft itself is scaled down accordingly, which can look a little off.
 
 ![front_R7 Vostok_1](https://user-images.githubusercontent.com/12999059/75024334-22428f80-5491-11ea-80ad-b31ccd9bcf05.png)
 
-![front_R7 Vostok (Buil 2)_4](https://user-images.githubusercontent.com/12999059/75111042-5783e480-562d-11ea-82cf-9dd011c43db0.png)
+For a more accurate look, there is an optional rescale patch in GameData\TantaresLV\Patches\Soyuz_B9_Rescale (enabled by renaming .disabled to .cfg; note that B9 Partswitch and Module Manager are required).  This adds a switch to adjust the top diameter of the adapter parts to 1.5m.  There is also a thrust plate, decoupler and RD-110A engine in the same size to match.  The Vostok spacecraft itself needs to be tweakscaled up slightly to the same diameter.
 
-_8K72K Vostok-K_
+![image](https://user-images.githubusercontent.com/12999059/76161452-a2245700-612b-11ea-959d-91ba790885e8.png)
