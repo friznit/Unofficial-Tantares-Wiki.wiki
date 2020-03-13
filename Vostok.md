@@ -55,7 +55,13 @@ _Meteor-1 Weather Satellite (Vostok-2M LV)_
 
 ![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
 
+
+### Vostok Alternative Builds
 _Vostok Spacecraft (Vostok-K LV)_
+
+The 8K72K Vostok-K tapers in slightly towards the top of the core stage to match the diameter of the Blok-E and Vostok spacecraft.  Tantares sticks strictly to standard KSP part sizes so the adapter parts taper from 1.875 to 1.25.
+
+![image](https://user-images.githubusercontent.com/12999059/75111032-315e4480-562d-11ea-99e0-1541fad83fe8.png)
 
 ![front_R7 Vostok (Buil 2)_4](https://user-images.githubusercontent.com/12999059/75111042-5783e480-562d-11ea-82cf-9dd011c43db0.png)
 
