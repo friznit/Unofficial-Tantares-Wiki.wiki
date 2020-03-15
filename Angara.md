@@ -7,4 +7,4 @@ Mod: Nontares
 |Angara 1.2|         | URM-1   | Blok-I |  |
 |Angara A5 | 4x URM-1| URM-1   | URM-2  |  |
 
-![](https://user-images.githubusercontent.com/12999059/76705128-af19eb00-66d5-11ea-9b83-f65130fb1e97)
+![front_Angara_2](https://user-images.githubusercontent.com/12999059/76711318-d4731d00-6706-11ea-9edb-ba46762aeea8.png)
