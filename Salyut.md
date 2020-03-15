@@ -1,6 +1,5 @@
-Salyut Dolgovremennaya Orbitalnaya Stanziya (Long term orbital station).
+Four Salyut Dolgovremennaya Orbitalnaya Stanziya (Long term orbital station) crewed scientific research platforms were successfully launched.  Salyut was also used as a cover for the highly secretive Almaz-OPS military station launches.  Salyut 1 (DOS-1) was the first station to orbit and remained in space for 175 days.  It was successfully visited by a crewed Soyuz 7K-OK.
 
-* Salyut 1 (DOS 1).  Visited by Soyuz 7K-OK.
 * Salyut 4 (DOS 4).
 * Salyut 6 (DOS 5).  Visited by Soyuz 7K-TG
 
