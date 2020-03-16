@@ -12,5 +12,9 @@ Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resu
 
 _Salyut 6 (DOS-5) with Progress 7K-TG_
 
+![Salyut 7](https://user-images.githubusercontent.com/12999059/76772657-2ebcbe00-6799-11ea-8a30-90e7accaa1bf.png)
+
+_Salyut 7 (DOS-6) with TKS and Soyuz-T_
+
 ### Third Generation
 DOS-7 and DOS-8 were equipped with docking sphere on the front that mounted multiple docking ports to allow for modular space station builds.  Neither received Salyut designations as DOS-7 became the Mir Core Module and DOS-8 was used as the Zvezda Service Module on ISS.
