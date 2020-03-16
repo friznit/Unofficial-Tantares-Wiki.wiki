@@ -4,9 +4,9 @@ Salyut Dolgovremennaya Orbitalnaya Stanziya (Long term orbital station) were cre
 ### Second Generation
 Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resupply craft to dock whilst keeping the Soyuz 7K-T and later Soyuz-T docked to the front.  After crewed operation were discontinued, an unmanned TKS spacecraft was permanently docked to the station.  The VA return capsule was separated and de-orbited.  Salyut 7 (DOS-6) was outwardly similar to DOS-5.  Various crew and modules were used over its 9 year lifetime, including Soyuz-T, Progress 7K-TG and TKS spacecraft.
 
-### Third Generation
-DOS-7 and DOS-8 were equipped with docking sphere on the front that mounted multiple docking ports to allow for modular space station builds.  Neither received Salyut designations as DOS-7 became the Mir Core Module and DOS-8 was used as the Zvezda Service Module on ISS.
-
 ![Salyut 6 DOS-5 and Progress 7K-TG](https://user-images.githubusercontent.com/12999059/74605522-adeaa380-50c0-11ea-864e-42d5d69c4a94.png)
 
 _Salyut 6 (DOS-5) with Progress 7K-TG_
+
+### Third Generation
+DOS-7 and DOS-8 were equipped with docking sphere on the front that mounted multiple docking ports to allow for modular space station builds.  Neither received Salyut designations as DOS-7 became the Mir Core Module and DOS-8 was used as the Zvezda Service Module on ISS.
