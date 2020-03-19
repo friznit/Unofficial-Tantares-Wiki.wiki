@@ -1,10 +1,3 @@
-* Vostok
-* _Voskhod_
-* Soyuz
-* Zvezda
-* TMK
-* Orel
-
 ![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
 
 _Vostok_
