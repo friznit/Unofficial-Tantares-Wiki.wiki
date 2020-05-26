@@ -12,7 +12,7 @@
 * Andromeda S5.4 "Fjeligeit" Orbital Engine
 * Andromeda 66A Full-Moon Antenna (placed on engine housing in x4 symmetry)
 
-/
+/ 
 
 ## Soyuz First Generation
 **Soyuz 7K-OK**
