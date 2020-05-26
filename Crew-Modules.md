@@ -141,6 +141,6 @@ From top to bottom:
 ### Soyuz-TM
 Soyuz-TM crew transports (not to be confused with 7K-TM) used for Mir and ISS missions are outwardly similar to the Soyuz-T but with different antennae on the orbital module.  TMA and TMA-M variants feature upgraded internal systems but are outwardly identical to the TM.
 
-![Soyuz-TM](https://user-images.githubusercontent.com/12999059/82907630-c3dcef80-9f5e-11ea-9698-44afa1b2bd03.png)
+The build is the same as Soyuz-T except the antennae are switched out for two Octans High Gain Antenna B.
 
-The same build as Soyuz-T except the antennae are switched out for two Octans High Gain Antenna B.
+![Soyuz-TM](https://user-images.githubusercontent.com/12999059/82907630-c3dcef80-9f5e-11ea-9698-44afa1b2bd03.png)
