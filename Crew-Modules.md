@@ -1,4 +1,4 @@
-Vostok (#Vostok)
+[Vostok](#Vostok)
 
 
 ## Vostok
