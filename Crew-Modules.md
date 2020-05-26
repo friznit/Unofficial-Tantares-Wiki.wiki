@@ -1,6 +1,6 @@
 ## Vostok
 <p>
-<IMG SRC="https://https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png" align="right" />
 </p>
 
 * Andromeda RP1 Return Parachute
