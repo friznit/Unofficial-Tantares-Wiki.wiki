@@ -1,4 +1,4 @@
-The LK was a single crewed lander launched on the N1-L3 rocket with a mission profile similar to the Apollo Saturn.  LK-700 was proposed as a direct ascent lunar lander programme using the UR-700 rocket as as an alternative to the N1-L3.
+LK-700 was proposed as a direct ascent lunar lander programme using the UR-700 rocket as as an alternative to the N1-L3, which used the single crewed LK lander with a mission profile similar to the Apollo Saturn.
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/76009685-83df1100-5f09-11ea-8ab3-01db22763a61.png" align="right" />
@@ -27,10 +27,6 @@ The LK was a single crewed lander launched on the N1-L3 rocket with a mission pr
 \
 \
 \
-**LK Lander**
-
-![LK](https://user-images.githubusercontent.com/12999059/76009690-86416b00-5f09-11ea-8bf8-9abbe09ef459.png)
-
 ![LK-700](https://user-images.githubusercontent.com/12999059/76009694-87729800-5f09-11ea-9b7a-7d537dc458db.png)
 
 _LK & LK-700 Landers_
