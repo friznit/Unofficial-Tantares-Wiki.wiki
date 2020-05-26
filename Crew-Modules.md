@@ -21,6 +21,8 @@ Soyuz 7K-OK is the first generation crew ferry for the Salyut 1 space station an
 
 ![Soyuz-7K-OK](https://user-images.githubusercontent.com/12999059/82907415-7f515400-9f5e-11ea-94bc-410f923984ba.png)
 
+From top to bottom:
+
 * Octans Basic Size 0.5 Docking Port (Male)
 * Tantares 93-B "Eldresfaere" Orbital Module
   * Atria-Octans High Gain Antenna
