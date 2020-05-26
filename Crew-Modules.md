@@ -55,6 +55,23 @@ Designed in parallel with the 7K-L1, the Soyuz 7K-L3 (also known as 7K-LOK or ju
 
 ![Soyuz-LOK](https://user-images.githubusercontent.com/12999059/82907491-97c16e80-9f5e-11ea-8471-7da5a2290b25.png)
 
+From top to bottom:
+
+* Petra Size 0.5 Docking Port
+  * Lepus CA-1 Low Gain Antenna
+  * Octans MOE 3A RCS (in 4x symmetry)
+* Virgo 93A "Manekuppola" Orbital Module
+* Tantares Size 0 Inline Parachute
+* Virgo 12-A "Manelampe" Crew Capsule
+* Tantares Size 1 Heatshield
+* Tantares Size 1 Separator
+  * Octans Spotlight B
+  * Octans Linear MOE (in 4x symmetry)
+* Virgo Size 1 Monoprop Tank A
+* Virgo Size 1 Radiator Monoprop Tank B
+  * Octans Star Tracker
+* Virgo S5.62 "Manekanin" Service Module
+
 ## Soyuz Second Generation
 **Soyuz 7K-T**
 
