@@ -1,9 +1,3 @@
-* [Vostok](#Vostok)
-* [Soyuz First Generation](#Soyuz First Generation)
-* [Soyuz Second Generation](#Soyuz Second Generation)
-* [Soyuz Third Generation](#Soyuz Third Generation)
-* [Soyuz Fourth Generation](#Soyuz Fourth Generation)
-
 ## Vostok
 Launched on the 8K72K Vostok-K carrier rocket, Vostok is a tiny, single crew capsule for low orbit and reentry.  The later Voskhod is similar but designed to squeeze two extra crew on board and Voskhod 2 features an external inflatable airlock.
 
