@@ -37,7 +37,6 @@ Designed in parallel with the 7K-L1, the Soyuz 7K-L3 (also known as 7K-LOK or ju
 The second generation Soyuz ferry for the Salyut and Almaz space stations, not to be confused with Soyuz-T, is derived from military Soyuz concept studies (such as the Soyuz 7K-VI).  Relying solely on battery power, the solar panels are replaced by two large whip antennae.  The spacecraft is also used as the basis of the Progress 7K-TG unmanned resupply craft, which replaces the descent module with an OKD fuel tank for refuelling the Salyut space stations.  7K-T is launched aboard a Soyuz-U carrier rocket.
 
 ![Soyuz-7K-T](https://user-images.githubusercontent.com/12999059/74365830-bd1ed800-4dc6-11ea-810b-3aa603a932e3.png)
-Soyuz-7K-T
 
 **Soyuz 7K-TM**
 
@@ -52,13 +51,14 @@ The "Zvezda" is essentially a mini space station based on a modified Soyuz and d
 ![Soyuz-VI](https://user-images.githubusercontent.com/12999059/74365843-c4de7c80-4dc6-11ea-8c08-1d53142463da.png)
 
 ## Soyuz Third Generation
+**Soyuz-T**
 
-
-
+Soyuz-T features straight solar panels, an enhanced Igla rendezvous system and new RCS.
 
 ![Soyuz-T](https://user-images.githubusercontent.com/12999059/74365850-c90a9a00-4dc6-11ea-813d-898d2a1bf671.png)
-Soyuz-T
+
+## Soyuz Fourth Generation
+Soyuz-TM crew transports used for Mir and ISS missions are outwardly similar to the Soyuz-T but with different antennae on the orbital module.  TMA and TMA-M variants feature upgraded internal systems but are outwardly identical to the TM.
 
 ![Soyuz-TM](https://user-images.githubusercontent.com/12999059/74365864-cf007b00-4dc6-11ea-961c-b8ad331818fd.png)
 Soyuz-TM
-
