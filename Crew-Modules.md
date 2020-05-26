@@ -1,6 +1,18 @@
-![image](https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png)
+## Vostok
+<p>
+<IMG SRC="https://https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png" align="right" />
+</p>
 
-_Vostok_
+* Andromeda RP1 Return Parachute
+* Andromeda 55A Half-Moon Antenna (placed on parachute housing in x4 symmetry)
+* Andromeda 1CS "Rullendemann" Crew Module
+* Andromeda D95 Decoupler
+* Andromeda Small Monoprop Tank (placed in two lots of x6 symmetry around decoupler)
+* Andromeda VK3 Avionics Package
+* Andromeda S5.4 "Fjeligeit" Orbital Engine
+* Andromeda 66A Full-Moon Antenna (placed on engine housing in x4 symmetry)
+
+## Soyuz
 
 ![Soyuz-7K-OK](https://user-images.githubusercontent.com/12999059/74365785-aaa49e80-4dc6-11ea-9062-804b567f6018.png)
 Soyuz-7K-OK
