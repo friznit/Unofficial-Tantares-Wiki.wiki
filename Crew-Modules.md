@@ -15,7 +15,7 @@ From top to bottom:
 * Andromeda 66A Full-Moon Antenna (placed on engine housing in x4 symmetry)
 
 ## Soyuz First Generation
-**Soyuz 7K-OK**
+### Soyuz 7K-OK
 
 Soyuz 7K-OK is the first generation crew ferry for the Salyut 1 space station and is derived from the proposed Soyuz A circumlunar vehicle.  7K-OK has distinctive bent solar panels and a large Igla docking system.  The 7K-OKS variant (also known as the 7kT-OK) introduces a "probe and drogue" docking system that allows internal transfer between spacecraft.
 
