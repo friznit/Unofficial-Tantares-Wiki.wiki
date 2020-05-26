@@ -113,9 +113,28 @@ From top to bottom:
 ## Soyuz Third Generation
 ### Soyuz-T
 
-Soyuz-T features straight solar panels, an enhanced Igla rendezvous system and new RCS.
+Outwardly similar looking to the 7K-T, the Soyuz-T features straight solar panels, an enhanced Igla rendezvous system and new RCS.
 
 ![Soyuz-T](https://user-images.githubusercontent.com/12999059/82907602-ba538780-9f5e-11ea-97d3-54877622f88b.png)
+
+From top to bottom:
+
+* Octans Size 0.5 Docking Port (Male)
+  * Octans Spotlight B
+* Tantares 93-C "Nysfaere" Orbital Module
+  * Atria-Octans High Gain Antenna
+  * Atria I-B2 Passive Antenna
+* Tantares Size 0 Inline Parachute
+* Tantares 12-A "Vingleboks" Crew Capsule
+  * Octans Periscope
+* Tantares Size 1 Heatshield
+* Tantares Size 1 Separator
+  * Octans MOE 3B RCS (in 4x symmetry)
+* Tantares Size 1 Service Compartment
+  * Octans Solar Panel B (in 2x symmetry)
+  * Octans Star Tracker
+* Tantares S5.80 "Vognkasse" Propulsion Unit
+  * Octans Star Tracker
 
 ## Soyuz Fourth Generation
 ### Soyuz-TM
