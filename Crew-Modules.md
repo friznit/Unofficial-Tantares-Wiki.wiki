@@ -27,6 +27,7 @@ From top to bottom:
 * Tantares 93-B "Eldresfaere" Orbital Module
   * Atria-Octans High Gain Antenna
   * Atria I-B2 Passive Antenna
+* Tantares Size 0 Inline Parachute
 * Tantares 12-A "Vingleboks" Crew Capsule
   * Octans Periscope
 * Tantares Size 1 Heatshield
@@ -45,6 +46,8 @@ From top to bottom:
 Designed for crewed circumlunar missions and launched on a Proton-K rocket, the Soyuz 7K-L1 "Zond" spacecraft has a support cone in place of the orbital module that houses a high gain antenna and scientific equipment.
 
 ![Soyuz-LK1](https://user-images.githubusercontent.com/12999059/82907455-8d06d980-9f5e-11ea-9475-0a2d21f89aef.png)
+
+Essentially the same as the 7K-OK but replace the orbital module with a Tantares Size 0.5 to Size 0 Adapter topped by a Rotanev Size 0.5 Structural Cap and add science experiments to taste.  Place a Lepus SD-1 High Gain Antenna on the side.
 
 **Soyuz 7K-L3 (LOK)**
 
