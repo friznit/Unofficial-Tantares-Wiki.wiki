@@ -19,6 +19,23 @@ Soyuz 7K-OK is the first generation crew ferry for the Salyut 1 space station an
 
 ![Soyuz-7K-OK](https://user-images.githubusercontent.com/12999059/82907415-7f515400-9f5e-11ea-94bc-410f923984ba.png)
 
+* Octans Basic Size 0.5 Docking Port (Male)
+* Tantares 93-B "Eldresfaere" Orbital Module
+  * Atria-Octans High Gain Antenna
+  * Atria I-B2 Passive Antenna
+* Tantares 12-A "Vingleboks" Crew Capsule
+  * Octans Periscope
+* Tantares Size 1 Heatshield
+* Tantares Size 1 Separator
+  * Octans Basic Linear RCS Ports ports placed on the separator
+    * Type B in 2x symmetry on cardinal axes
+    * Type A in 2x symmetry angled 45 degrees forwards
+    * Type A in 4x symmetry
+* Tantares Size 1 Basic Service Compartment
+  * Octans Basic Solar Panel B (placed separately with part switch set to side mount left/right)
+* Tantares S5.35 "Rullekasse" Propulsion Unit
+  * Octans Star Tracker
+
 **Soyuz 7K-L1**
 
 Designed for crewed circumlunar missions and launched on a Proton-K rocket, the Soyuz 7K-L1 "Zond" spacecraft has a support cone in place of the orbital module that houses a high gain antenna and scientific equipment.
