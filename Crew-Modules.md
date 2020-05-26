@@ -87,6 +87,8 @@ A similar build to the 7K-OK.  Key differences are an Octans Size 0.5 Docking Po
 
 ![Soyuz-7K-TM](https://user-images.githubusercontent.com/12999059/82907556-aad43e80-9f5e-11ea-8e42-665ec853b07f.png)
 
+Another variant of the same basic build.  Replace the docking port with an Octans Androgynous Size 0.5 Docking Port A with four Eridani DC1 Communications Antennae in symmetry around the top, and two Pavonis Solar Panel B in 2x symmetry side mounted to the service compartment.
+
 ### Soyuz VI
 
 The "Zvezda" is essentially a mini space station based on a modified Soyuz and designed to inspect and destroy enemy satellites.
