@@ -4,6 +4,7 @@
 </p>
 
 From top to bottom:
+
 * Andromeda RP1 Return Parachute
 * Andromeda 55A Half-Moon Antenna (placed on parachute housing in x4 symmetry)
 * Andromeda 1CS "Rullendemann" Crew Module
