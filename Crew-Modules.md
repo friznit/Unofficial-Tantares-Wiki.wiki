@@ -91,9 +91,24 @@ Another variant of the same basic build.  Replace the docking port with an Octan
 
 ### Soyuz VI
 
-The "Zvezda" is essentially a mini space station based on a modified Soyuz and designed to inspect and destroy enemy satellites.
+The "Zvezda" is essentially a tiny space station based on a modified Soyuz and designed to inspect and destroy enemy satellites.
 
 ![Soyuz-VI](https://user-images.githubusercontent.com/12999059/82907579-b293e300-9f5e-11ea-81cd-0704eaf03255.png)
+
+From top to bottom:
+
+* Dalim Wide Spectrum Radiometer
+  * Octans Basic Linear RCS Port D (in 2x symmetry)
+* Tantares Size 0 Inline Parachute
+* Tantares 12-A "Vingleboks" Crew Capsule
+* Tantares Size 1 Heatshield
+* Tantares Size 1 Separator
+  * Octans Basic Linear RCS Port B (in 4x symmetry)
+* Tantares 12-d "Koplboks" Orbital Module
+* Tantares Size 1 Basic Service Compartment
+* Tantares S5.35 "Rullekasse" Propulsion Unit
+  * Octans Basic Linear RCS Port B (in 4x symmetry)
+* 2x stock PB-NUK RTG set away from the engine housing using EAS struts
 
 ## Soyuz Third Generation
 ### Soyuz-T
