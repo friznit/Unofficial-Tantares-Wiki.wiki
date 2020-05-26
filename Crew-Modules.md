@@ -129,7 +129,8 @@ From top to bottom:
   * Octans Periscope
 * Tantares Size 1 Heatshield
 * Tantares Size 1 Separator
-  * Octans MOE 3B RCS (in 4x symmetry)
+  * Octans MOE 3B RCS (in 2x symmetry)
+  * Octans Linear RCS (place a pair in mirror mode on each side)
 * Tantares Size 1 Service Compartment
   * Octans Solar Panel B (in 2x symmetry)
   * Octans Star Tracker
