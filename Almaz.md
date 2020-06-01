@@ -8,6 +8,7 @@ Almaz Orbitalnaya Pilotiruemaya Stanziya (Orbital Manned Station) was a highly s
 * Vega Size 1.5 Inline Fuselage A
   * Octans RCS 3A (in x4 symmetry)
 * Vega 18-A1 Command Module
+  * Hamal LI2 Double Block Battery
 * Vega Size 2 to Size 1.5 Inline Adapter
 * Vega 25-A1 Tail Compartment
   * Octans RCS 3B (in 4x symmetry)
