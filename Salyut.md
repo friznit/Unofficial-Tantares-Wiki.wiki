@@ -1,6 +1,23 @@
 ### First Generation
 Salyut Dolgovremennaya Orbitalnaya Stanziya (Long term orbital station) were crewed scientific research platforms.  Salyut was also used as a cover for the highly secretive Almaz-OPS military station launches.  Salyut 1 (DOS-1) was the first station to orbit and remained in space for 175 days.  It was successfully visited by a crewed Soyuz 7K-OK. Salyut 4 (DOS-4) was successfully visited by both crewed and unmanned Soyuz 7K-T, proving the longevity of the systems in space.
 
+* Octans Size 0.5 Docking Port B
+* Vega 12-A2 Airlock Compartment
+  * Andromeda Small Monoprop Tank (x13)
+  * Atria I-A1 & I-B1 Extending Antennae
+  * Lepus CA-2 Low Gain Folding Antenna
+  * Atria-Octana Basic High Gain Antenna
+  * Octans Solar Panel B (in 2x symmetry)
+* Vega Size 1.5 to Size 1 Inline Adapter
+  * Octans MOE 4B RCS (in 2x symmetry)
+* Vega 18-A1 Command Module
+* Vega Size 2 to Size 1.5 Inline Adapter
+* Vega 25-A1 Tail Compartment
+* Hamal CA1 Avionics Hub
+* Tantares S5.35 "Rullekasse" Propulsion Unit
+  * Atria I-A1 & I-B1 Extending Antennae
+  * Octans Solar Panel B (in 2x symmetry)
+
 ![Salyut 1 DOS-1](https://user-images.githubusercontent.com/12999059/76769895-ff0bb700-6794-11ea-85ab-016a7df5760c.png)
 
 _Salyut-1 (DOS-1) with Soyuz 7K-OK_
