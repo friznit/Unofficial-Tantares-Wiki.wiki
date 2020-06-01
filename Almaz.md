@@ -19,6 +19,10 @@ Almaz Orbitalnaya Pilotiruemaya Stanziya (Orbital Manned Station) was a highly s
   * Vega OE2 "Spion" Rocket Engines (in 2x symmetry, offset from airlock door)
 * Octans Size 0.5 Docking Port B
   * Atria I-A1 & I-B1 Extending Antennae
+\
+\
+\
+\
 
 ![front_Almaz 1_2](https://user-images.githubusercontent.com/12999059/75611453-8eb53280-5b12-11ea-8018-e7bd5f9d0af3.png)
 
