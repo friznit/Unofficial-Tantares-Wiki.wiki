@@ -6,7 +6,7 @@ Originally built as a liquid rocket booster for Energia, Zenit is a standalone m
 |Zenit-3M / 3SLB |   | RD-171                    | Blok-DM       |
 |Zenit-3F |          | RD-171                    | Fregat        |
 
-### Launch Vehicle
+### Basic Build Guide
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/75033541-1069e800-54a3-11ea-9af5-0450b56e814b.png" align="right" />
