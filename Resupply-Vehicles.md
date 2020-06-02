@@ -1,13 +1,37 @@
+### TKS & FGB Tug
 Transportniy Korabl Snabzheniya (Transport Supply Craft) was designed for both crewed and autonomous resupply flights to Almaz stations, though it was never used operationally.  It featured a Functional Control Block (FGB) and a three man Return Vehicle (VA).  The VA was a derivative of the LK-1 lunar flyby and LK-700 lunar lander concepts.  The FGB later formed the basis for several space station modules including the ISS Zarya FGB.
 
 ![image](https://user-images.githubusercontent.com/12999059/76262520-7781ed80-6254-11ea-95a7-539e0902b414.png)
 
-_FGB Tug_
+**FGB Tug**
+* Sargas 18-B Control Core B
+  * Octans MOE 3B RCS (in 2x symmetry)
+* Sargas Size 1.5 Docking Ring B
+* Aquila 18-B2 Crew Compartment B
+  * Vega OE2 "Spion" Rocket Engine (in 2x symmetry)
+  * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
+  * Eridani DC1 Communications Antenna (x2 mirrored)
+  * Cursa P-A2 Solar Array (in 2x symmetry)
+* Aquila Size 2 to Size 1.5 Adapter
+  * Atria I-A1 & I-B1 Extending Antennae
+* Aquila ACU-25 Autonomous Control Unit
+* Octans Size 0.5 Docking Port B
+  * Octans MOE 3B RCS (in 2x symmetry)
+
+**TKS**
+TKS is an FGB tug with the Sargas control core replaced by a VA return capsule.
 
 ![front_TKS_1](https://user-images.githubusercontent.com/12999059/76124172-093df080-5ff2-11ea-8557-dee3db2f1fb5.png)
 
-_TKS_
+* Alnair OGC Control Block
+* Alnair 11D442 Thruster Block
+* Alnair MR0 Return Parachute
+* Alnair LK1 Capsule
+* Alnair Size 1.5 Heatshield
+* Sargas Size 1.5 Docking Ring B
+* Remainder of FGB as above
 
+### Progress
 Progress expendable cargo craft is derived from the Soyuz spacecraft and launched on the same Soyuz rocket.  Progress 7K-TG was replaced by the upgraded Progress-M, based on Soyuz-T designs, which features solar panels to extend autonomous flight for up to 30 days.  It also has a Raduga capsule for returning cargo from orbit, which is delivered in the cargo and substituted for the vessel's docking probe before it leaves the station.
 
 ![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/76124128-ead7f500-5ff1-11ea-8eae-4e176ff9fda0.png)
