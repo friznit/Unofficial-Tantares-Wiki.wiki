@@ -33,12 +33,13 @@ TKS is an FGB tug with the Sargas control core replaced by a VA return capsule.
 * Remainder of FGB as above
 
 ### Progress
-Progress expendable cargo craft is derived from the Soyuz spacecraft and launched on the same Soyuz rocket.  Progress 7K-TG was replaced by the upgraded Progress-M, based on Soyuz-T designs, which features solar panels to extend autonomous flight for up to 30 days.  It also has a Raduga capsule for returning cargo from orbit, which is delivered in the cargo and substituted for the vessel's docking probe before it leaves the station.
+**Progress 7K-TG**
 
-7K-TG build is very similar to Soyuz 7K-T except the crew modules are replaced by a Hamal FS1 Forward Section and a Hamal PC1 Propellant Control Block with a CA1 Avionics Hub.
+Progress expendable cargo craft is derived from the Soyuz spacecraft and launched on the same Soyuz rocket.  7K-TG build is very similar to Soyuz 7K-T except the crew modules are replaced by a Hamal FS1 Forward Section and a Hamal PC1 Propellant Control Block with a CA1 Avionics Hub.
 
 ![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/76124128-ead7f500-5ff1-11ea-8eae-4e176ff9fda0.png)
 
+From top to bottom:
 * Octans Size 0.5 Docking Port A (Male)
 * Hamal FS1 Forward Section
   * Atria-Octans High Gain Antenna
@@ -51,10 +52,20 @@ Progress expendable cargo craft is derived from the Soyuz spacecraft and launche
 * Tantares S5.35 "Rullekasse" Propulsion Unit
   * Atria I-B2 Passive Antennae
 
+**Progress-M**
 
-
-_Progress 7K-TG_
+Progress 7K-TG was replaced by the upgraded Progress-M, based on Soyuz-T designs, which features solar panels to extend autonomous flight for up to 30 days.  It also has a Raduga capsule for returning cargo from orbit, which is delivered in the cargo and substituted for the vessel's docking probe before it leaves the station.
 
 ![front_Progress-M_1](https://user-images.githubusercontent.com/12999059/76779110-be1a9f00-67a2-11ea-99c5-f7b4a6fbbc79.png)
 
-_Progress-M_
+From top to bottom:
+* Octans Size 0.5 Docking Port (Male)
+  * Octans High Gain Antenna B (x2)
+* Hamal FS1 Forward Section
+* Hamal PC2 Propellant Control Block
+  * Hamal LI2 Double Block Battery (in 4x symmetry)
+* Hamal CA1 Avionics Hub
+  * Octans MOE 4A RCS (in 4x symmetry)
+* Tantares Size 1 Basic Service Compartment
+  * Octans Solar Panel B (in 2x symmetry)
+* Tantares S5.80 "Vognkasse" Propulsion Unit
