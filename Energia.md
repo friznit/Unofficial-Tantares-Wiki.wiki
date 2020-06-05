@@ -34,9 +34,9 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
   * Aquila 93-A Node with 4x Node Caps
   * Eridani 8E4 Power Bank
   * Aquila 18-B2 Crew Compartment B
+  * Vega OE2 "Spion" Rocket Engines (in 2x Symmetry)
   * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
   * Cursa P-A2 Solar Array (in 2x Symmetry)
-  * Vega OE2 "Spion" Rocket Engines (in 2x Symmetry)
   * Aquila Size 2 to Size 1.5 Adapter
   * Aquila ACU-25 Autonomouse Control Unit
 * Habitation Segment
@@ -58,6 +58,6 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 
 ![front_Polyus_1](https://user-images.githubusercontent.com/12999059/75047952-9eec6280-54bf-11ea-8a19-c56796cbe027.png)
 
-![front_Energia-M_1](https://user-images.githubusercontent.com/12999059/75047932-9562fa80-54bf-11ea-80fd-217e51aa5bd4.png)
+![front_ Energia-M _1](https://user-images.githubusercontent.com/12999059/83868459-cdb2df80-a722-11ea-85aa-dd2a01e0daf4.png)
 
 _Energia-M_
