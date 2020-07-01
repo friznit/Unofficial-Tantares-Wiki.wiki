@@ -36,7 +36,7 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
   * Aquila 18-B2 Crew Compartment B
   * Vega OE2 "Spion" Rocket Engines (in 2x Symmetry)
   * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
-  * Cursa P-A2 Solar Array (in 2x Symmetry)
+  * Cursa Solar Array B (in 2x Symmetry)
   * Aquila Size 2 to Size 1.5 Adapter
   * Aquila ACU-25 Autonomouse Control Unit
 * Habitation Segment
