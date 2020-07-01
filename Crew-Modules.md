@@ -18,8 +18,8 @@ From top to bottom:
 
 \
 \
-\ 
-
+\
+  
 ## LK-1
 The Chelomei LK-1 is a manned lunar flyby spacecraft consisting of a VA re-entry capsule and PAB service module with a small rocket motor for mid-course correction.  It was planned to be launched on a UR-500K rocket with a Translunar Injection Stage but was cancelled in favour of the Soyuz 7K-L1.  The re-entry capsule design influenced the TKS and LK-700 lander designs.
 
