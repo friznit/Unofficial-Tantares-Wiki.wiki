@@ -48,7 +48,7 @@ From top to bottom:
 * Hamal CA1 Avionics Hub
   * Octans MOE 4A RCS (in 4x symmetry)
 * Tantares Size 1 Basic Service Compartment
-  * Eridani DC2 Communications Antennae (in 2x symmetry)
+  * Octans Whip Antenna B (in 2x symmetry)
 * Tantares S5.35 "Rullekasse" Propulsion Unit
   * Atria I-B2 Passive Antennae
 
