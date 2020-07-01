@@ -10,7 +10,7 @@ Transportniy Korabl Snabzheniya (Transport Supply Craft) was designed for both c
 * Aquila 18-B2 Crew Compartment B
   * Vega OE2 "Spion" Rocket Engine (in 2x symmetry)
   * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
-  * Eridani DC1 Communications Antenna (x2 mirrored)
+  * Eridani Low Gain Antenna B (x2 mirrored)
   * Cursa P-A2 Solar Array (in 2x symmetry)
 * Aquila Size 2 to Size 1.5 Adapter
   * Atria I-A1 & I-B1 Extending Antennae
