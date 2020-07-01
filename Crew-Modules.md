@@ -16,6 +16,26 @@ From top to bottom:
 * Andromeda S5.4 "Fjeligeit" Orbital Engine
 * Andromeda 66A Full-Moon Antenna (placed on engine housing in x4 symmetry)
 
+## LK-1
+The Chelomei LK-1 is a manned lunar flyby spacecraft consisting of a VA re-entry capsule and PAB service module with a small rocket motor for mid-course correction.  It was planned to be launched on a UR-500K rocket with a Translunar Injection Stage but was cancelled in favour of the Soyuz 7K-L1.  The re-entry capsule design influenced the TKS and LK-700 lander designs.
+
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/86241535-f94aad80-bb9a-11ea-8f25-f15d9cde82ac.png" align="right" />
+</p>
+
+From top to bottom:
+
+* Auriga MR2 Drogue Parachute
+* Auriga MR1 Return Parachute
+* Alnair LK1 " Maneskraper" Capsule
+* Alnair Size 1.5 Heatshield
+* LQ-SMC Decoupler
+* Aquarius Size 1.5 Service Module A
+  * Cursa Solar Array B (in x2 symmetry)
+  * Octans MOE 4B RCS (in x2 symmetry)
+  * Octans While Antenna B(in x4 symmetry)
+* Auriga RB Orbital Engine
+
 ## Soyuz First Generation
 ### Soyuz 7K-OK
 
