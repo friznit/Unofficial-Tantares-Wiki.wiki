@@ -40,8 +40,8 @@ Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resu
 * Tucana 25-A2 Tail Section
   * Octans Linear MOE (x8 in two lots of 4x symmetry)
   * Dorado Liquid Fuel Vent
-* Eridani MS2 Mounting Plate
-* Eridani AP5 Rocket Motors (in 2x symmetry)
+* Tucana Size 2 to Size 0.5 Flat Adapter
+* Vega OE1 "Spion" Rocket Engines (in 2x symmetry)
 * Octans Size 0.5 Docking Port B
   * Atria I-A1 & I-B1 90 Extending Antennae
 
@@ -50,7 +50,7 @@ Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resu
 _Salyut 6 (DOS-5) with Progress 7K-TG_
 
 **DOS-6 Build Guide**
-The build is almost identical to DOS-5 except the tail section uses the Tucana 25-A1 variant with a Tucana Size 2 to Size 0.5 Flat Adapter in place of the mounting plate and the manoeuvre engines are replaced by Vega OE1 "Spion" Rocket Engines.
+The build is almost identical to DOS-5 except the tail section uses the Tucana 25-A1 variant.
 
 ![Salyut 7](https://user-images.githubusercontent.com/12999059/76772657-2ebcbe00-6799-11ea-8a30-90e7accaa1bf.png)
 
