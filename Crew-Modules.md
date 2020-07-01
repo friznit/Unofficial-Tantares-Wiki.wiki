@@ -109,7 +109,7 @@ The second generation Soyuz ferry for the Salyut and Almaz space stations, not t
 
 ![Soyuz-7K-T](https://user-images.githubusercontent.com/12999059/82907521-a14ad680-9f5e-11ea-93cb-09e5fb0a57a5.png)
 
-A similar build to the 7K-OK.  Key differences are an Octans Size 0.5 Docking Port A (Male) with an Octans Spotlight A affixed to the side and the solar panels are replaced by two Eridani DC2 Communications Antennae on the side of the service compartment.  Two Octans Basic Linear RCS Port C go on the sides of the orbital module.
+A similar build to the 7K-OK.  Key differences are an Octans Size 0.5 Docking Port A (Male) with an Octans Spotlight A affixed to the side and the solar panels are replaced by two Octans Whip Antenna B on the side of the service compartment.  Two Octans Basic Linear RCS Port C go on the sides of the orbital module.
 
 ### Soyuz 7K-TM
 
@@ -117,7 +117,7 @@ A similar build to the 7K-OK.  Key differences are an Octans Size 0.5 Docking Po
 
 ![Soyuz-7K-TM](https://user-images.githubusercontent.com/12999059/82907556-aad43e80-9f5e-11ea-8e42-665ec853b07f.png)
 
-Another variant of the same basic build.  Replace the docking port with an Octans Androgynous Size 0.5 Docking Port A with four Eridani DC1 Communications Antennae in symmetry around the top, and two Pavonis Solar Panel B in 2x symmetry side mounted to the service compartment.
+Another variant of the same basic build.  Replace the docking port with an Octans Androgynous Size 0.5 Docking Port A with four Octans Whip Antenna A in symmetry around the top, and two Pavonis Solar Panel B in 2x symmetry side mounted to the service compartment.
 
 ### Soyuz VI
 
