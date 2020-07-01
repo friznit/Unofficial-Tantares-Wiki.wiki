@@ -15,9 +15,7 @@ From top to bottom:
 * Andromeda VK3 Avionics Package
 * Andromeda S5.4 "Fjeligeit" Orbital Engine
 * Andromeda 66A Full-Moon Antenna (placed on engine housing in x4 symmetry)
-\
-\
-\
+
 <br />
 
 ## LK-1
