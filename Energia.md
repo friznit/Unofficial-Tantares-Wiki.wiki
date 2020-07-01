@@ -30,9 +30,9 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 
 **Polyus Spacecraft**
 * Zarya FGB
-  * Eridani DM2 Docking Port
+  * Octans Size 0.5 Docking Port B
   * Aquila 93-A Node with 4x Node Caps
-  * Eridani 8E4 Power Bank
+  * _Eridani 8E4 Power Bank (Deprecated but no replacement yet; can use Eridani adapter in the meantime)_
   * Aquila 18-B2 Crew Compartment B
   * Vega OE2 "Spion" Rocket Engines (in 2x Symmetry)
   * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
