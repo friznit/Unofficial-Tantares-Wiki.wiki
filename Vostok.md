@@ -6,6 +6,10 @@ The R-7 derived launch vehicle was developed further for the Luna and Vostok pro
 
 11A57 Voskhod was an 8K78-M Molniya-M without the Blok-L fourth stage.  Voskhod was basically a Vostok crew module redesigned to squeeze two extra crew on board.  11K59 Polyot was essentially the same LV used as a stopgap between the cancelled UR-200 and Tsyklon, and was used to launch the ASAT test vehicle in 1963.
 
+![front_Vostok US2_1](https://user-images.githubusercontent.com/12999059/88461416-3ef94e00-ce9b-11ea-9624-84aecfe53a67.png)
+
+_Universal Storage 2_ mod has some terrific payload bays designed to interface with Tantares Vostok pod
+
 |Launch Vehicle|Boosters|Core Stage|Upper Stage|
 |---|---|---|---|
 |8K72 Luna      |Blok-B, V, G, D RD-107|Blok-A RD-108 |Blok-E RD-0105|
