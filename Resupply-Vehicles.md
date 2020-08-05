@@ -5,18 +5,19 @@ Transportniy Korabl Snabzheniya (Transport Supply Craft) was designed for both c
 
 **FGB Tug**
 * Sargas 18-B Control Core B
-  * Octans MOE 3B RCS (in 2x symmetry)
 * Sargas Size 1.5 Docking Ring B
 * Aquila 18-B2 Crew Compartment B
+  * Octans MOE 3B RCS (in 2x symmetry)
   * Vega OE2 "Spion" Rocket Engine (in 2x symmetry)
   * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
-  * Octans Whip Antenna A (x2 mirrored)
-  * Cursa P-A2 Solar Array (in 2x symmetry)
-* Aquila Size 2 to Size 1.5 Adapter
-  * Atria I-A1 & I-B1 Extending Antennae
-* Aquila ACU-25 Autonomous Control Unit
-* Octans Size 0.5 Docking Port B
+  * Eridani Low Gain Antenna A (x2 mirrored)
+  * Cursa Solar Array B (in 2x symmetry)
   * Octans MOE 3B RCS (in 2x symmetry)
+* Aquila Size 2 to Size 1.5 Adapter
+* Aquila ACU-25 Autonomous Control Unit
+* Aquila Size 2 to Size 0.5 Adapter
+* Octans Size 0.5 Docking Port B
+  * Atria Active & Passive Antennae
 
 **TKS**
 
@@ -24,10 +25,10 @@ TKS is an FGB tug with the Sargas control core replaced by a VA return capsule.
 
 ![front_TKS_1](https://user-images.githubusercontent.com/12999059/76124172-093df080-5ff2-11ea-8557-dee3db2f1fb5.png)
 
-* Alnair OGC Control Block
+* Alnair 62-A Control Block
 * Alnair 11D442 Thruster Block
-* Alnair MR0 Return Parachute
-* Alnair LK1 Capsule
+* Alnair Size 0.5 Parachute
+* Alnair 18-A Crew Capsule
 * Alnair Size 1.5 Heatshield
 * Sargas Size 1.5 Docking Ring B
 * Remainder of FGB as above
