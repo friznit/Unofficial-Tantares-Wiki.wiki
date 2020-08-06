@@ -29,7 +29,7 @@
 * Progress (ORV 1978-) uses Soyuz LV
 
 ### Moon Base
-* Zvedza - DLB Lunar Base concept, successor to the N1-L3 manned lunar expedition programme (1962-74)
+* Zvezda - DLB Lunar Base concept, successor to the N1-L3 manned lunar expedition programme (1962-74)
 
 ### Notable Satellite Programmes
 * Sputnik 1-3 - First satellites (1957-60).  Many other satellites designated as "Sputnik" by the West
