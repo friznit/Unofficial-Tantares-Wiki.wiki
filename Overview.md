@@ -25,7 +25,7 @@
 * Almaz/TKS - Secret military space station and TKS resupply craft.  Rolled into Salyut (1960's)
 * Salyut - First space station (1971-86)
 * Mir - First modular space station (1986-2001)
-* ISS - Russian Orbital Segment (Zarya and Zvedza names borrowed from old programmes)(1998)
+* ISS - Russian Orbital Segment (Zarya and Zvezda names borrowed from old programmes)(1998)
 * Progress (ORV 1978-) uses Soyuz LV
 
 ### Moon Base
