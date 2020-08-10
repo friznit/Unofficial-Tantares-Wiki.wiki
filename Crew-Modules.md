@@ -29,9 +29,9 @@ From top to bottom:
 
 * Auriga MR2 Drogue Parachute
 * Auriga MR1 Return Parachute
-* Alnair LK1 " Maneskraper" Capsule
+* Alnair 18-A "Avansert" Crew Capsule
 * Alnair Size 1.5 Heatshield
-* LQ-SMC Decoupler
+* Castor Size 1.5 Decoupler
 * Aquarius Size 1.5 Service Module A
   * Cursa Solar Array B (in x2 symmetry)
   * Octans MOE 4B RCS (in x2 symmetry)
