@@ -18,9 +18,9 @@ A-RS12 is an alternative 4-engine "light" version of the Proton main engine stac
 * Castor Size 2 Decoupler
 * A-RS11 "Tordenvaer" Rocket Engine
 
-![Proton](https://user-images.githubusercontent.com/12999059/74605305-da052500-50be-11ea-958c-2de4a802ffd4.png)
+![Proton](https://user-images.githubusercontent.com/12999059/89776521-fd56dd00-db01-11ea-8948-17026b5d814b.png)
 
-_Proton-K_
+_Proton LV; Blok-D & Briz-M Upper Stages_
 
 ![image](https://user-images.githubusercontent.com/12999059/74605312-f3a66c80-50be-11ea-9407-62a1630524f9.png)
 
