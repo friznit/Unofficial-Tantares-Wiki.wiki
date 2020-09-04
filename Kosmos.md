@@ -14,7 +14,7 @@ Extra tanks are available to tailor the rocket to a specific mission profile.
 |Chara Size 0.5 Fuel Tank A||
 |Chara Size 0.5 Fuel Tank B|Corvus Size 1 Fuel Tank B|
 |Chara RD-119 "Halefjaer" Rocket Engine|Corvus DU-49 "Eremittkreps" Rocket Engine|
-|Chara Size 0.5 Decoupler|Chara Size 1 Decoupler|
+|Castor Size 0.5 Decoupler|Castor Size 1 Decoupler|
 |Chara Size 0.5 Fuel Tank D|Corvus Size 1 Fuel Tank D|
 |Chara RD-214 "Fjaer" Rocket Engine|Corvus RD-216 "Kongekrabbe" Rocket Engine|
 |Canopus Basic Fin A (4x Symmetry)|Canopus Basic Fin A (4x Symmetry)|
