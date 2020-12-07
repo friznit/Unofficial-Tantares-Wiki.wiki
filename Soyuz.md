@@ -40,7 +40,7 @@ _Soyuz-U_ from top to bottom:
     * Stock Radial Decoupler
     * Tantares Size 1.5 Booster Fuel Tank A
     * Tantares RD-107 "Hagehval" Rocket Engine
-    * Canopus Basic Fin A
+    * Canopus Basic Fin B
 
 ![Soyuz-7K-T](https://user-images.githubusercontent.com/12999059/75030753-b49c6080-549c-11ea-95b6-a10c41c23a81.png)
 
