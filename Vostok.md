@@ -50,7 +50,7 @@ From top to bottom:
     * Stock Radial Decoupler
     * Tantares Size 1.5 Booster Fuel Tank A
     * Tantares RD-107 "Hagehval" Rocket Engine
-    * Canopus Basic Fin A
+    * Canopus Basic Fin B
 
 ### Spacecraft
 ![Meteor](https://user-images.githubusercontent.com/12999059/74605565-2e110900-50c1-11ea-8a47-fad622067ed7.png)
