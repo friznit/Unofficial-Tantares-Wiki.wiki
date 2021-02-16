@@ -58,6 +58,6 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 
 ![front_Polyus_1](https://user-images.githubusercontent.com/12999059/75047952-9eec6280-54bf-11ea-8a19-c56796cbe027.png)
 
-![front_ Energia-M _1](https://user-images.githubusercontent.com/12999059/83868459-cdb2df80-a722-11ea-85aa-dd2a01e0daf4.png)
+![front_ Energia M](https://user-images.githubusercontent.com/12999059/108061869-da792880-7050-11eb-8385-1617c7d99453.png)
 
 _Energia-M_
