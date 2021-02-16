@@ -14,10 +14,6 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 * If the Polyus won't radially attach to the body of Energia, nudge a small structural girder into the side to use as an anchor point.
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/75047928-91cf7380-54bf-11ea-92b1-328bf20b7270.png" align="right" />
-</p>
-
-<p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/108061662-8a9a6180-7050-11eb-80b3-b3fb825c64bb.png" align="right" />
 </p>
 
