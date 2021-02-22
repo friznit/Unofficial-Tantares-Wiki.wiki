@@ -34,14 +34,14 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 
 **Polyus Spacecraft**
 * Zarya FGB
-  * Octans Size 0.5 Docking Port B
-  * Aquila 93-A Node with 4x Node Caps
-  * Eridani Size 1.5 to Size 0.5 Adapter
+  * Sargas 18-B Control Block B
+  * Sargas Size 1.5 Docking Ring B
   * Aquila 18-B2 Crew Compartment B
   * Tantares RD-0255R Rocket Engines (in 2x Symmetry)
   * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
   * Cursa Solar Array B (in 2x Symmetry)
   * Aquila Size 2 to Size 1.5 Adapter
+  * Aquila ACU-25 Autonomous Control Block
 * Habitation Segment
   * Rotanev 25A "Spordress" Control Block
   * Rotanev 25-A1 Crew Compartment A
