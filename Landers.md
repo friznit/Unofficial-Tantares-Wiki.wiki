@@ -22,8 +22,8 @@ LK-700 was proposed as a direct ascent lunar lander programme using the UR-700 r
 * Aquarius Size 1.5 Service Module A
 * Aquarius Size 1.5 Service Module B
 * Aquila Size 1.5 Adapter
-* Hamal CA1 Avionics Hub
-* Corvus DU-49 Rocket Engine
+* Hamal Size 1 Fuel Tank A
+* Tantares DU-49 Rocket Engine
 \
 \
 \
