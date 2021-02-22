@@ -12,10 +12,11 @@ Originally built as a liquid rocket booster for Energia, Zenit is a standalone m
 <IMG SRC="https://user-images.githubusercontent.com/12999059/75033541-1069e800-54a3-11ea-9af5-0450b56e814b.png" align="right" />
 </p>
 
-* LR-5BA Fairing Base
-* H-1440 Fuel Tank
-* H-180 Fuel Tank
-* H-R120 "Lynavieder" Rocket Engine
+* Fairing Base
+* Hydra Size 2 Fuel Tank B
+* Hydra Size 2 Engine Mount
+* Tantares RD-8 "Vannkopp" Rocket Engine (x4)
+* Tantares RD-120 "Vannbotte" Rocket Engine
 * Castor Size 2 Decoupler
-* H-5760 Fuel Tank
-* H-R171 "Lynnedsiag" Rocket Engine
+* Hydra Size 2 Fuel Tank D
+* Tantares RD-170 "Nordstjerne" Rocket Engine
