@@ -9,7 +9,6 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 | Vulkan-Hercules | 8x Zenit LRB | 1x RD-0120 |  |
 
 ### Basic Build Guide
-* In theory the core should be LH2/LOX fuelled.  Stock LF/Ox is denser and TWR may suffer, so it may be necessary to adjust the fuel load.
 * Polyus is mounted upside down with a fairing covering the functional cargo block
 * If the Polyus won't radially attach to the body of Energia, nudge a small structural girder into the side to use as an anchor point.
 
@@ -18,29 +17,33 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 </p>
 
 **Energia Launch Vehicle**
-* R-5760 Fuel Tank
-* R-36864 Fuel Tank
-* R-EM1 Engine Mount
-* 4x R-0120 "Snofonn" Rocket Engines
-* 4x Zenit Boosters (radially mounted)
+* Rotanev Size 4 Nose Fuel Tank
+* Rotanev Size 4 Fuel Tank A
+* Rotanev Size 4 Fuel Tank D
+* Rotanev Size 4 Engine Mount B
+* Tantares R-0120 Rocket Engines (x4; Shroud config)
+* Zenit Boosters (2x mirrored pairs radially mounted)
   * Hydraulic Detachment Manifold
-  * H-N20 Aerodynamic Nose Cone
-  * H-5760 Fuel Tank
-  * H-R171 "Lynnedsiag" Rocket Engine
+  * Hydra Size 2 Nose Fuel Tank B
+  * Stock Sepratron I
+  * Hydra Size 2 Fuel Tank B
+  * Hydra Recovery Bay A
+  * Hydra Size 2 Fuel Tank D
+  * Hydra Recovery Bay B
+  * Tantares RD-170 Rocket Engine (Shroud config)
 
 **Polyus Spacecraft**
 * Zarya FGB
   * Octans Size 0.5 Docking Port B
   * Aquila 93-A Node with 4x Node Caps
-  * _Eridani 8E4 Power Bank (Deprecated but no replacement yet; can use Eridani adapter in the meantime)_
+  * Eridani Size 1.5 to Size 0.5 Adapter
   * Aquila 18-B2 Crew Compartment B
-  * Vega OE2 "Spion" Rocket Engines (in 2x Symmetry)
+  * Tantares RD-0255R Rocket Engines (in 2x Symmetry)
   * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
   * Cursa Solar Array B (in 2x Symmetry)
   * Aquila Size 2 to Size 1.5 Adapter
-  * Aquila ACU-25 Autonomouse Control Unit
 * Habitation Segment
-  * Rotanev 25A "Spordress" Control Core
+  * Rotanev 25A "Spordress" Control Block
   * Rotanev 25-A1 Crew Compartment A
   * Rotanev 25-A2 Crew Compartment B
   * Rotanev Size 2 Battery Module A
