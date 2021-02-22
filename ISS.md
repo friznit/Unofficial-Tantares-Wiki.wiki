@@ -12,10 +12,10 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
 * Acquila 18-B1 Crew Compartment A
   * Acquila AR-1 Active Radiator Panel (x2)
   * Eridani Solar Array A2 (x2)
-  * Acquila RFT-D2 Fuel Tank (x4)
+  * Acquila RFT-D2 Fuel Tank (x4 Default Config)
 * Acquila 18-B2 Crew Compartment B
   * Acquila AR-2 Active Radiator Panel (x2)
-  * Acquila RFT-D2 Fuel Tank (x4)
+  * Acquila RFT-D2 Fuel Tank (x4 Alternate Config)
   * Octans MOE 4B RCS (x2)
   * Andromeda Small Monoprop Tank (x8)
   * LV-1R "Spider" Liquid Fuel Engines (x6)
