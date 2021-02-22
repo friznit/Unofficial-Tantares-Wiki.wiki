@@ -37,18 +37,22 @@ TKS is an FGB tug with the Sargas control core replaced by a VA return capsule.
 ### Progress
 **Progress 7K-TG**
 
-Progress expendable cargo craft is derived from the Soyuz spacecraft and launched on the same Soyuz rocket.  7K-TG build is very similar to Soyuz 7K-T except the crew modules are replaced by a Hamal FS1 Forward Section and a Hamal PC1 Propellant Control Block with a CA1 Avionics Hub.
+Progress expendable cargo craft is derived from the Soyuz spacecraft and launched on the same Soyuz rocket.  7K-TG build is very similar to Soyuz 7K-T except the crew modules are replaced by a Hamal 12-B Orbital Module, Hamal 12-A Control Block and a Size 1 Gyroscope.
 
 ![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/76124128-ead7f500-5ff1-11ea-8eae-4e176ff9fda0.png)
 
 From top to bottom:
 * Octans Size 0.5 Docking Port A (Male)
-* Hamal FS1 Forward Section
-  * Atria-Octans High Gain Antenna
+* Hamal 12-B Orbital Module
+  * Atria-Octans Basic High Gain Antenna
   * Atria I-A2 & I-B2 Passive Antennae
-* Hamal PC1 Propellant Control Block
-* Hamal CA1 Avionics Hub
-  * Octans MOE 4A RCS (in 4x symmetry)
+  * Octans Basic Linear RCS Port C (in 2x symmetry)
+* Hamal 12-A Control Block
+* Hamal Size 1 Gyroscope
+  * Octans Basic Linear RCS Ports ports placed on the gyro:
+    * Type B in 2x symmetry on cardinal axes
+    * Type A in 2x symmetry angled 45 degrees forwards
+    * Type A in 4x symmetry
 * Tantares Size 1 Basic Service Compartment
   * Octans Whip Antenna B (in 2x symmetry)
 * Tantares S5.35 "Rullekasse" Propulsion Unit
