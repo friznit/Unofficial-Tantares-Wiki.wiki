@@ -11,7 +11,7 @@ From top to bottom:
 * Andromeda 55A Half-Moon Antenna (placed on parachute housing in x4 symmetry)
 * Andromeda 1CS "Rullendemann" Crew Module
 * Andromeda D95 Decoupler
-* Andromeda Small Monoprop Tank (placed in two lots of x6 symmetry around decoupler)
+* Andromeda Small Fuel Tank (placed in two lots of x6 symmetry around decoupler)
 * Andromeda VK3 Avionics Package
 * Andromeda S5.4 "Fjeligeit" Orbital Engine
 * Andromeda 66A Full-Moon Antenna (placed on engine housing in x4 symmetry)
