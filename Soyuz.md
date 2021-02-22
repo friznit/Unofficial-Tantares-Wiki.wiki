@@ -24,6 +24,8 @@ _Soyuz-U_ from top to bottom:
 </p>
 
 * Fregat
+  * Tantares Upper Stage 62-A Control Block
+  * Amethyst 11D425 Rocket Engine
 * Castor Size 1 Decoupler
 * Blok I Upper Stage
   * Canopus Size 1.5 Aeroshell Fairing
