@@ -29,6 +29,7 @@ _Soyuz-U_ from top to bottom:
 * Castor Size 1 Decoupler
 * Blok I Upper Stage
   * Canopus Size 1.5 Aeroshell Fairing
+  * Tantares Size 1.5 Fuel Tank A
   * Tantares Size 1.5 Fuel Tank B
   * Tantares RD-0110 "Hageugle" Rocket Engine
 * R-7 Core & Boosters
