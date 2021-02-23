@@ -28,10 +28,11 @@ Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resu
 
 **DOS-5 Build Guide**
 * Octans Size 0.5 Docking Port B
-* Tucana Size 1 to Size 0.5 Flat Adapter
+* Tucana Size 1 to Size 0.5 Forward Adapter
 * Tucana 12-A1 Airlock Section
-  * Atria I-A1 & I-B1 90 degree Antennae
-  * Hamal LI2 Double Block Battery
+  * Atria Active & Passive Folding Antennae
+  * Atria-Octans Basic High Gain Antenna
+* Tucana Size 1.5 to Size 1 Flat Adapter
 * Tucana 18-A1 Command Module
   * Cursa P-A2 Solar Array (in 2x symmetry plus 1 ventral)
 * Tucana Size 2 to Size 1.5 Inline Adapter
@@ -39,9 +40,9 @@ Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resu
   * Octans Linear MOE (x8 in two lots of 4x symmetry)
   * Dorado Liquid Fuel Vent
 * Tucana Size 2 to Size 0.5 Flat Adapter
-* Vega OE1 "Spion" Rocket Engines (in 2x symmetry)
+* Tantares RD-0225 Rocket Engines (in 2x symmetry)
 * Octans Size 0.5 Docking Port B
-  * Atria I-A1 & I-B1 90 Extending Antennae
+  * Atria Active & Passive Folding Antennae
 
 ![Salyut 6 DOS-5 and Progress 7K-TG](https://user-images.githubusercontent.com/12999059/74605522-adeaa380-50c0-11ea-864e-42d5d69c4a94.png)
 
