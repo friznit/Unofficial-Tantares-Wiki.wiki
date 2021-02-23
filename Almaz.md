@@ -4,21 +4,20 @@ Almaz Orbitalnaya Pilotiruemaya Stanziya (Orbital Manned Station) was a highly s
 
 ### Basic Build Guide
 
-* Vega Size 1 to Size 0 Inline Adapter
-* Vega Size 1.5 to Size 1 Inline Adapter
-  * Atria I-A1 & I-B1 Extending Antennae
-* Vega Size 1.5 Inline Fuselage A
+* Grus Size 1 Adapter
+  * Atria Active & Passive Extending Antennae
+* Grus Size 1.5 Adapter
   * Octans RCS 3A (in x4 symmetry)
-* Vega 18-A1 Command Module
-  * Hamal LI2 Double Block Battery
-* Vega Size 2 to Size 1.5 Inline Adapter
-* Vega 25-A1 Tail Compartment
+* Grus Size 1.5 Fuselage
+* Grus 18-A Crew compartment
+* Grus Size 2 to Size 1.5 Crew Compartment
+* Grus 25-A Crew Compartment
   * Octans RCS 3B (in 4x symmetry)
-* Vega 12-B1 Airlock Compartment
-  * Vega PVA1 Solar Array (in 2x symmetry)
-  * Vega OE2 "Spion" Rocket Engines (in 2x symmetry, offset from airlock door)
-* Octans Size 0.5 Docking Port B
-  * Atria I-A1 & I-B1 Extending Antennae
+* Grus 12-B Crew Compartment
+  * Grus Solar Array (in 2x symmetry)
+  * Tantares RD-0225R Rocket Engines (in 2x symmetry, offset from airlock door)
+* Octans Size 0.5 Docking Port B (Female)
+  * Atria Active & Passive Extending Antennae
 \
 \
 \
