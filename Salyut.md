@@ -3,20 +3,20 @@ Salyut Dolgovremennaya Orbitalnaya Stanziya (Long term orbital station) were cre
 
 **DOS-1 Build Guide**
 * Octans Size 0.5 Docking Port B
-* Vega 12-A2 Airlock Compartment
-  * Andromeda Small Monoprop Tank (x13)
-  * Atria I-A1 & I-B1 Extending Antennae
+* Grus 12-A Crew Compartment
+  * Andromeda Small Fuel Tank (x14)
+  * Atria Active & Passive Extending Antennae
   * Lepus CA-2 Low Gain Folding Antenna
   * Atria-Octans Basic High Gain Antenna
   * Octans Solar Panel B (in 2x symmetry)
-* Vega Size 1.5 to Size 1 Inline Adapter
+* Aquila Size 1.5 to Size 1 Adapter
   * Octans MOE 4B RCS (in 2x symmetry)
-* Vega 18-A1 Command Module
-* Vega Size 2 to Size 1.5 Inline Adapter
-* Vega 25-A1 Tail Compartment
-* Hamal CA1 Avionics Hub
+* Grus 18-A Crew Compartment
+* Grus Size 2 to Size 1.5 Crew Compartment
+* Grus 25-A Crew Compartment
+* Hamal Size 1 Gyroscope
 * Tantares S5.35 "Rullekasse" Propulsion Unit
-  * Atria I-A1 & I-B1 Extending Antennae
+  * Atria Active & Passive Folding Antennae
   * Octans Solar Panel B (in 2x symmetry)
 
 ![Salyut 1 DOS-1](https://user-images.githubusercontent.com/12999059/76769895-ff0bb700-6794-11ea-85ab-016a7df5760c.png)
