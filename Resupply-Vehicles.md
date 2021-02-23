@@ -45,15 +45,15 @@ From top to bottom:
 * Octans Size 0.5 Docking Port A (Male)
 * Hamal 12-B Orbital Module
   * Atria-Octans Basic High Gain Antenna
-  * Atria I-A2 & I-B2 Passive Antennae
+  * Atria Active & Passive Antennae
   * Octans Basic Linear RCS Port C (in 2x symmetry)
-* Hamal 12-A Control Block
+* Hamal 12-A Control Block (Type A Config)
 * Hamal Size 1 Gyroscope
   * Octans Basic Linear RCS Ports ports placed on the gyro:
     * Type B in 2x symmetry on cardinal axes
     * Type A in 2x symmetry angled 45 degrees forwards
     * Type A in 4x symmetry
-* Tantares Size 1 Basic Service Compartment
+* Hamal Size 1 Fuel Tank
   * Octans Whip Antenna B (in 2x symmetry)
 * Tantares S5.35 "Rullekasse" Propulsion Unit
   * Atria I-B2 Passive Antennae
@@ -67,11 +67,11 @@ Progress 7K-TG was replaced by the upgraded Progress-M, based on Soyuz-T designs
 From top to bottom:
 * Octans Size 0.5 Docking Port (Male)
   * Octans High Gain Antenna B (x2)
-* Hamal FS1 Forward Section
-* Hamal PC2 Propellant Control Block
+* Hamal 12-B Orbital Module
+* Hamal 12-A Control Block (Type B Config)
   * Hamal LI2 Double Block Battery (in 4x symmetry)
-* Hamal CA1 Avionics Hub
+* Hamal Size 1 Gyroscope
   * Octans MOE 4A RCS (in 4x symmetry)
-* Tantares Size 1 Basic Service Compartment
+* Hamal Size 1 Fuel Tank
   * Octans Solar Panel B (in 2x symmetry)
 * Tantares S5.80 "Vognkasse" Propulsion Unit
