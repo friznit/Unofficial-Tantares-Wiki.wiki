@@ -28,8 +28,6 @@ Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resu
 
 **DOS-5 Build Guide**
 * Octans Size 0.5 Docking Port B
-* Castor CR-B Control Core
-  * Atria-Octans Basic High Gain Antenna
 * Tucana Size 1 to Size 0.5 Flat Adapter
 * Tucana 12-A1 Airlock Section
   * Atria I-A1 & I-B1 90 degree Antennae
