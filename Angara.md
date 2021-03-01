@@ -15,7 +15,7 @@ Mod: Eisenhower Astronautics
 Angara 1.1 is a single URM-1 core with a 1.875m fairing and features a pair of CRU-I Roll Control Surfaces on the engine mount in addition to two Roll Control Thrusters.  Angara 1.2 adds a Blok-I upper stage using a Youngstown 1.2 1000 Liquid Fuel Tank, Avionics and Engine Mount with the AnR-0124 Engine.  The Briz upper stages can be built with parts from the Tantares LV mod.
 
 <p>
-<IMG SRC=".png" align="right" />
+<IMG SRC="![image](https://user-images.githubusercontent.com/12999059/109514683-36ef3580-7a9e-11eb-93fc-ad6d73a35583.png)" align="right" />
 </p>
 
 * URM-2
