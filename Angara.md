@@ -39,4 +39,5 @@ Angara 1.1 is a single URM-1 core with a 1.875m fairing and features a pair of C
   * AnR-191 "Bessemer" Liquid Fuel Engine (AnR-191 Config)
 
 ![Angara A5](https://user-images.githubusercontent.com/12999059/109515952-93068980-7a9f-11eb-80e9-9c4b7a7adec3.png)
+
 _Angara 1.2; Angara 1.2pp; Angara A3; Angara A5_
