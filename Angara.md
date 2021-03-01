@@ -11,3 +11,29 @@ Mod: Eisenhower Astronautics
 |Angara A3 | 2x URM-1 | URM-1 | URM-2  | Briz-M  |
 |Angara A5 | 4x URM-1 | URM-1 | URM-2  | Briz-M or KVTK |
 
+### Basic Build Guide
+Angara 1.1 is a single URM-1 core with a 1.875m fairing and features a pair of CRU-I Roll Control Surfaces on the engine mount in addition to two Roll Control Thrusters.  Angara 1.2 adds a Blok-I upper stage using a Youngstown 1.2 1000 Liquid Fuel Tank, Avionics and Engine Mount with the AnR-0124 Engine.  The Briz upper stages can be built with parts from the Tantares LV mod.
+
+<p>
+<IMG SRC=".png" align="right" />
+</p>
+
+* URM-2
+  * Youngstown 2.75m Large Fairing Base
+  * Youngstown CRU-II Avionics Modules
+  * Youngstown Common Rocket Unit II 1420 Liquid Fuel Tank
+  * Youngstown CRU-II Engine Mount
+  * AnR-0124 Liquid Fuel Engine
+* URM-1
+  * Youngstown Adapter Interstage
+  * Youngstown Core Separatron (in 2x symmetry)
+  * Youngstown Common Rocket Unit I 3160 Liquid Fuel Tank
+  * Youngstown Common Rocket Unit I 2160 Liquid Fuel Tank
+  * AnR-191 "Bessemer" Liquid Fuel Engine (AnR-191 Config)
+  * Youngstown CRU-I Roll Control Thruster (in 2x symmetry)
+* Boosters
+  * Youngstown 1.875m Radial Decoupler
+  * Youngstown Common Rocket Unit I Booster Nosecone
+  * Youngstown Common Rocket Unit I 3160 Liquid Fuel Tank
+  * Youngstown Common Rocket Unit I 2160 Liquid Fuel Tank
+  * AnR-191 "Bessemer" Liquid Fuel Engine (AnR-191 Config)
