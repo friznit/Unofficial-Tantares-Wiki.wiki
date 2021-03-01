@@ -17,11 +17,11 @@ Angara 1.1 is a single URM-1 core with a 1.875m fairing and features a pair of C
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/109514683-36ef3580-7a9e-11eb-93fc-ad6d73a35583.png" align="right" />
 </p>
-\
-\
-\
-\
-
+/
+/
+/
+/
+/
 * URM-2
   * Youngstown 2.75m Large Fairing Base
   * Youngstown CRU-II Avionics Modules
