@@ -36,3 +36,4 @@ Tantares uses Kerbalised names.  The real life equivalents are listed below for 
 * A-R/L = Proton
 * H- (Hyrda) = Zenit
 * LV- = N1
+* Youngstown = Angara
