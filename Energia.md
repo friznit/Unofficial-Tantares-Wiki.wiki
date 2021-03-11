@@ -59,7 +59,7 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
     * Rotanev Size 0.5 Structural Cap
   * RCS, Antennae and other greebles placed as desired
 
-![front_Polyus_1](https://user-images.githubusercontent.com/12999059/75047952-9eec6280-54bf-11ea-8a19-c56796cbe027.png)
+![front_ Energia-Polyus _3](https://user-images.githubusercontent.com/12999059/110822551-1470cf80-8289-11eb-93c8-e82988e2ffc7.png)
 
 ![front_ Energia M](https://user-images.githubusercontent.com/12999059/108061869-da792880-7050-11eb-8385-1617c7d99453.png)
 
