@@ -21,6 +21,7 @@
 * [Crew Modules](Crew-Modules)
 * [Resupply Vehicles](Resupply-Vehicles)
 * [Landers](Landers)
+* [Satellites](Satellites)
 
 ### Other (Non Tantares)
 - - - -
