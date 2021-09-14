@@ -1,6 +1,8 @@
 The Soviet Union's 1st generation Mars-Venus flyby probe, Venera 1VA launched on Molniya 8K78 in 1961.  The first attempt failed to achieve Earth orbit but the second probe made planetary flyby although telemetry failed and no data was transmitted.
 ![Venera 1MV](https://user-images.githubusercontent.com/12999059/127345186-47fca322-a9ee-4972-a90c-4464470e72a5.png)
 
+The Zenit family of reconnaissance satellites were based on the Vostok bus, first launched on Vostok-K in 1962
+
 
 Venera 4V1M, launched aboard a Proton-K Blok-D (1975), was a 4th generation Mars-Venus (4MV) orbiter and lander
 ![Venera 4MV](https://user-images.githubusercontent.com/12999059/127345200-c450d384-54c1-4f5b-96a9-4e67a700f055.png)
