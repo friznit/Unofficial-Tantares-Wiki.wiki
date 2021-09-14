@@ -16,6 +16,8 @@ From top to bottom:
 * Andromeda TDU-1 Integrated Engine Module
 * Andromeda Low Gain Antenna (Type A config placed on engine housing in x4 symmetry)
 
+<br />
+
 ## Voskhod
 The later Voskhod is similar to Vostok but designed to squeeze extra crew on board and features an external inflatable airlock.
 
