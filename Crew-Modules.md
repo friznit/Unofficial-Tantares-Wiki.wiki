@@ -22,7 +22,7 @@ From top to bottom:
 The later Voskhod is similar to Vostok but designed to squeeze extra crew on board and features an external inflatable airlock.
 
 <p>
-<IMG SRC="https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png" align="right" />
+<IMG SRC="https://user-images.githubusercontent.com/12999059/133249426-9aceed20-26cb-46e5-81f6-c25852622f2b.png" align="right" />
 </p>
 
 From top to bottom:
