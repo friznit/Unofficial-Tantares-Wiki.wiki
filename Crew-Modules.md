@@ -1,5 +1,5 @@
 ## Vostok
-Launched on the 8K72K Vostok-K carrier rocket, Vostok is a tiny, single crew capsule for low orbit and reentry.  The later Voskhod is similar but designed to squeeze two extra crew on board and Voskhod 2 features an external inflatable airlock.
+Launched on the 8K72K Vostok-K carrier rocket, Vostok is a tiny, single crew capsule for low orbit and reentry.
 
 <p>
 <IMG SRC="https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png" align="right" />
@@ -10,6 +10,26 @@ From top to bottom:
 * Andromeda Size 0 Parachute
 * Andromeda Low Gain Antenna (Type B config placed on parachute housing in x4 symmetry)
 * Andromeda 12-A "Ildkule" Crew Capsule
+* Andromeda Size 0.5 Decoupler
+* Andromeda Sphere Fuel Tank A (placed in two lots of x6 symmetry around decoupler)
+* Andromeda Size 1 Control Block
+* Andromeda TDU-1 Integrated Engine Module
+* Andromeda Low Gain Antenna (Type A config placed on engine housing in x4 symmetry)
+
+## Voskhod
+The later Voskhod is similar to Vostok but designed to squeeze extra crew on board and features an external inflatable airlock.
+
+<p>
+<IMG SRC="https://user-images.githubusercontent.com/12999059/74022300-20f36c00-4995-11ea-8deb-5b20702c2d5a.png" align="right" />
+</p>
+
+From top to bottom:
+
+* Andromeda S5.4 Rocket Engine
+* Tantares Size 0 Inline Parachute
+* Andromeda 12-B "Rullendeluft" Crew Capsule (Truncated Node style)
+* Andromeda Low Gain Antenna (Type B config placed on capsule in x4 symmetry)
+* Andromeda Size 0 Airlock
 * Andromeda Size 0.5 Decoupler
 * Andromeda Sphere Fuel Tank A (placed in two lots of x6 symmetry around decoupler)
 * Andromeda Size 1 Control Block
