@@ -8,13 +8,13 @@ Launched on the 8K72K Vostok-K carrier rocket, Vostok is a tiny, single crew cap
 From top to bottom:
 
 * Andromeda Size 0 Parachute
-* Andromeda 55A Half-Moon Antenna (placed on parachute housing in x4 symmetry)
-* Andromeda 1CS "Rullendemann" Crew Module
-* Andromeda D95 Decoupler
-* Andromeda Small Fuel Tank (placed in two lots of x6 symmetry around decoupler)
-* Andromeda VK3 Avionics Package
-* Andromeda S5.4 "Fjeligeit" Orbital Engine
-* Andromeda 66A Full-Moon Antenna (placed on engine housing in x4 symmetry)
+* Andromeda Low Gain Antenna (Type B config placed on parachute housing in x4 symmetry)
+* Andromeda 12-A "Ildkule" Crew Capsule
+* Andromeda Size 0.5 Decoupler
+* Andromeda Sphere Fuel Tank A (placed in two lots of x6 symmetry around decoupler)
+* Andromeda Size 1 Control Block
+* Andromeda TDU-1 Integrated Engine Module
+* Andromeda Low Gain Antenna (Type A config placed on engine housing in x4 symmetry)
 
 <br />
 
