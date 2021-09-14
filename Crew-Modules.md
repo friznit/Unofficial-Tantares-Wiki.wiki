@@ -7,7 +7,7 @@ Launched on the 8K72K Vostok-K carrier rocket, Vostok is a tiny, single crew cap
 
 From top to bottom:
 
-* Andromeda RP1 Return Parachute
+* Andromeda Size 0 Parachute
 * Andromeda 55A Half-Moon Antenna (placed on parachute housing in x4 symmetry)
 * Andromeda 1CS "Rullendemann" Crew Module
 * Andromeda D95 Decoupler
