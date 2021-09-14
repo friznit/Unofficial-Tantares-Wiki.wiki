@@ -2,6 +2,7 @@ The Soviet Union's 1st generation Mars-Venus flyby probe, Venera 1VA launched on
 ![Venera 1MV](https://user-images.githubusercontent.com/12999059/127345186-47fca322-a9ee-4972-a90c-4464470e72a5.png)
 
 The Zenit family of reconnaissance satellites were based on the Vostok bus, first launched on Vostok-K in 1962
+![image](https://user-images.githubusercontent.com/12999059/133251858-7cf20271-2b79-4fa7-9daf-8c85e9a50892.png)
 
 
 Venera 4V1M, launched aboard a Proton-K Blok-D (1975), was a 4th generation Mars-Venus (4MV) orbiter and lander
