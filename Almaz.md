@@ -4,19 +4,20 @@ Almaz Orbitalnaya Pilotiruemaya Stanziya (Orbital Manned Station) was a highly s
 
 ### Basic Build Guide
 
+* Grus Visible Light Telescope
 * Grus Size 1 Adapter
-  * Atria Active & Passive Extending Antennae
 * Grus Size 1.5 Adapter
   * Octans RCS 3A (in x4 symmetry)
 * Grus Size 1.5 Fuselage
 * Grus 18-A Crew compartment
+  * Hammal Battery B
 * Grus Size 2 to Size 1.5 Crew Compartment
 * Grus 25-A Crew Compartment
   * Octans RCS 3B (in 4x symmetry)
 * Grus 12-B Crew Compartment
   * Grus Solar Array (in 2x symmetry)
   * Tantares RD-0225R Rocket Engines (in 2x symmetry, offset from airlock door)
-* Octans Size 0.5 Docking Port B (Female)
+* Octans Size 0.5 Docking Port A (Female)
   * Atria Active & Passive Extending Antennae
 \
 \
