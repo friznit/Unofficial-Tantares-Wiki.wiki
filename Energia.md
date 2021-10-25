@@ -27,9 +27,10 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
   * Hydra Size 2 Nose Fuel Tank B
   * Stock Sepratron I
   * Hydra Size 2 Fuel Tank B
-  * Hydra Recovery Bay A
+    * Hydra Recovery Bay A
   * Hydra Size 2 Fuel Tank D
-  * Hydra Recovery Bay B
+  * Hydra Size 2 Fuel Tank D
+    * Hydra Recovery Bay B
   * Tantares RD-170 Rocket Engine (Shroud config)
 
 **Polyus Spacecraft**
