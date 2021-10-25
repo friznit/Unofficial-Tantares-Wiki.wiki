@@ -32,9 +32,6 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
   * Aquila Low Gain Antenna B (Short)
 
 **ISS Zvezda**
-
-![Zvezda](https://user-images.githubusercontent.com/12999059/138745286-2cf2349c-705a-4d6e-8c29-efcfd24a9a14.png)
-
 * Eridani Size 0.5 Node
   * Octans Size 0.5 Docking Port A (Female) (x3)
   * Acquila Size 0.5 Node Cap (x2)
@@ -50,3 +47,5 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
 * Eridani S5.79 Rocket Engine (x2)
 * Eridani High Gain Antenna
 * Octans Docking Port B (Female)
+
+![Zvezda](https://user-images.githubusercontent.com/12999059/138745286-2cf2349c-705a-4d6e-8c29-efcfd24a9a14.png)
