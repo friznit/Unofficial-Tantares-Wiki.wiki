@@ -27,10 +27,10 @@ _Salyut-1 (DOS-1) with Soyuz 7K-OK_
 Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resupply craft to dock whilst keeping the Soyuz 7K-T and later Soyuz-T docked to the front.  After crewed operation were discontinued, an unmanned TKS spacecraft was permanently docked to the station.  The VA return capsule was separated and de-orbited.  Salyut 7 (DOS-6) was outwardly similar to DOS-5.  Various crew and modules were used over its 9 year lifetime, including Soyuz-T, Progress 7K-TG and TKS spacecraft.
 
 **DOS-5 Build Guide**
-* Octans Size 0.5 Docking Port B
+* Octans Size 0.5 Docking Port A (Female)
 * Tucana Size 1 to Size 0.5 Forward Adapter
 * Tucana 12-A1 Airlock Section
-  * Atria Active & Passive Folding Antennae
+  * Atria Active & Passive Extending Antennae
   * Atria-Octans Basic High Gain Antenna
 * Tucana Size 1.5 to Size 1 Flat Adapter
 * Tucana 18-A1 Command Module
@@ -41,7 +41,7 @@ Salyut 6 (DOS-5) featured a second aft docking port allowing Progress 7K-TG resu
   * Dorado Liquid Fuel Vent
 * Tucana Size 2 to Size 0.5 Flat Adapter
 * Tantares RD-0225 Rocket Engines (in 2x symmetry)
-* Octans Size 0.5 Docking Port B
+* Octans Size 0.5 Docking Port A (Female)
   * Atria Active & Passive Folding Antennae
 
 ![Salyut 6 DOS-5 and Progress 7K-TG](https://user-images.githubusercontent.com/12999059/74605522-adeaa380-50c0-11ea-864e-42d5d69c4a94.png)
