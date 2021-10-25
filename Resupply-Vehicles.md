@@ -7,11 +7,11 @@ Transportniy Korabl Snabzheniya (Transport Supply Craft) was designed for both c
 * Sargas 18-A Control Block (Type B)
 * Sargas Size 1.5 Decoupler
 * Aquila 18-B Crew Compartment (Type B)
-  * Octans RCS 3B (2x symmetry)
-  * Tantares RD-0225R "Kjele" Rocket Engine (2x symmetry)
-  * Aquila Radial Fuel Tank (x4 symmetry; Short Radiator; Default (Overhang) style)
+  * Octans RCS 3B (x2 symmetry)
+  * Tantares S5.442 Rocket Engine (x2 symmetry)
+  * Aquila Radial Fuel Tank (x4 symmetry; Box; Default (Overhang) style)
   * Aquila Low Gain Antenna B (x2 mirrored; Long; 90 Degrees)
-  * Octans Basic Solar Panel B (2x symmetry)
+  * Aquila Solar Panel (x2 symmetry; Type A)
 * Aquila Size 2 to Size 1.5 Adapter
 * Aquila 25-A Control Block
   * Octans RCS 3B (2x symmetry)
