@@ -30,9 +30,10 @@ From top to bottom:
 </p>
 
 * Blok E Upper Stage (Luna & Vostok)
+  * A-USD01 Structural Decoupler
   * A-USF01 Fuel Tank
-  * A-109 "Brannteemmet" Rocket Engine
-  * A-109V "Gnisttemmet" Vernier Engines (in 4x symmetry)
+  * Tantares RD-0109 "Branntemmet" Rocket Engine
+  * RD-0109A "Gnisttemmet" Vernier Engines (in 4x symmetry)
 * Blok I Upper Stage (Voskhod & Molniya)
   * Canopus Size 1.5 Aeroshell Fairing
   * Dorado Liquid Fuel Vent (on side of Tank A)
