@@ -8,14 +8,14 @@ LK-700 was proposed as a direct ascent lunar lander programme using the UR-700 r
 * Aquarius Size 0 Drogue Parachute
 * Aquarius Size 0.5 Inline Parachute
 * Aquarius 18-A "Maneoyne" Landing Capsule
-* Aquarius  Size 1.5 Heatshield
+* Aquarius Size 1.5 Heatshield
 * Castor Size 1.5 Decoupler
 * Aquarius Size 1.5 Service Module B
 * Aquarius Size 1.5 Engine Mount (0.5m length; flip upside down)
 * Castor "Sprengningsnal" Aerospike
 * Castor Size 1.5 Decoupler
 * Aquarius Size 1.5 Fuselage A
-* Add RCS, Monoprop Tanks, Antennae, Experiments & Batteries as required
+* Add RCS, Antennae, Experiments & Batteries as required
 
 **Injection Stage**
 * Castor Size 1.5 T-Decoupler
