@@ -1,8 +1,11 @@
-The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby lander.  Meanwhile, the legacy of Almaz lives on in the ISS Zvezda Service Module.  Find a rough guide for building ISS using Benjee's Habtech2 mod on [ISS wiki here](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/International-Space-Station).
-
 ![ISS Zvezda Zarya](https://user-images.githubusercontent.com/12999059/76792260-933c4500-67ba-11ea-834b-73a4d4aae6d8.png)
 
+The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby lander.  Meanwhile, the legacy of Almaz lives on in the ISS Zvezda Service Module.  Find a rough guide for building ISS using Benjee's Habtech2 mod on [ISS wiki here](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/International-Space-Station).
+
 **ISS Zarya Core Module**
+
+![Zarya](https://user-images.githubusercontent.com/12999059/138745274-f9ad5a8f-a644-4d2d-b620-31351a75a2bc.png)
+
 * Aquila Size 0.5 Node
   * Octans Size 0.5 Docking Port A (Female) (x2 Type B)
   * Aquila Size 0.5 Node Cap (x3)
@@ -29,6 +32,9 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
   * Aquila Low Gain Antenna B (Short)
 
 **ISS Zvezda**
+
+![Zvezda](https://user-images.githubusercontent.com/12999059/138745286-2cf2349c-705a-4d6e-8c29-efcfd24a9a14.png)
+
 * Eridani Size 0.5 Node
   * Octans Size 0.5 Docking Port A (Female) (x3)
   * Acquila Size 0.5 Node Cap (x2)
