@@ -55,7 +55,7 @@ From top to bottom:
 * Alnair Size 1.5 Heatshield
 * Castor Size 1.5 Decoupler
 * Aquarius Size 1.5 Service Module A
-  * Octans Basic Solar Panel A (x2 symmetry)
+  * Octans Basic Solar Panel B (x2 symmetry)
   * Octans MOE 4B RCS (x2 symmetry)
   * Octans Whip Antenna B (x4 symmetry)
 * Auriga RB Orbital Engine
