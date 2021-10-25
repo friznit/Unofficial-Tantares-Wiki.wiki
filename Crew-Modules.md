@@ -9,7 +9,7 @@ From top to bottom:
 
 * Andromeda Size 0 Parachute
 * Andromeda Low Gain Antenna (Type B config placed on parachute housing in x4 symmetry)
-* Andromeda 12-A "Ildkule" Crew Capsule
+* Andromeda 12-A "Ildkule" Crew Capsule (Truncated Node)
 * Andromeda Size 0.5 Decoupler
 * Andromeda Sphere Fuel Tank A (placed in two lots of x6 symmetry around decoupler)
 * Andromeda Size 1 Control Block
@@ -29,7 +29,7 @@ From top to bottom:
 
 * Andromeda S5.4 Rocket Engine
 * Tantares Size 0 Inline Parachute
-* Andromeda 12-B "Rullendeluft" Crew Capsule (Truncated Node style)
+* Andromeda 12-B "Rullendeluft" Crew Capsule (Truncated Node)
 * Andromeda Low Gain Antenna (Type B config placed on capsule in x4 symmetry)
 * Andromeda Size 0 Airlock
 * Andromeda Size 0.5 Decoupler
