@@ -4,12 +4,12 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
 
 **ISS Zarya Core Module**
 * Aquila Size 0.5 Node
-  * Octans Docking Port B (Female) (x2)
-  * Acquila 93-A Node Cap (x3)
+  * Octans Size 0.5 Docking Port A (Female) (x2 Type B)
+  * Aquila Size 0.5 Node Cap (x3)
 * Eridani Size 1.5 to Size 0.5 Adapter
 * Cervantes Gyrodyne (x2)
   * Octans MOE 4B RCS (x2)
-* Acquila 18-B1 Crew Compartment A
+* Aquila 18-B1 Crew Compartment A
   * Acquila AR-1 Active Radiator Panel (x2)
   * Eridani Solar Array A2 (x2)
   * Acquila RFT-D2 Fuel Tank (x4 Default Config)
