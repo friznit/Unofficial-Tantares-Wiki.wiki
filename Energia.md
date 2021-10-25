@@ -36,11 +36,11 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 * Sargas 18-A Control Block (Type B)
 * Sargas Size 1.5 Decoupler
 * Aquila 18-B Crew Compartment (Type B)
-  * Octans RCS 3B (2x symmetry)
-  * Tantares RD-0225R "Kjele" Rocket Engine (2x symmetry)
-  * Aquila Radial Fuel Tank (x4 symmetry; Short Radiator; Default (Overhang) style)
+  * Octans RCS 3B (x2 symmetry)
+  * Tantares S5.422 Rocket Engine (x2 symmetry)
+  * Aquila Radial Fuel Tank (x4 symmetry; Box; Default (Overhang) style)
   * Aquila Low Gain Antenna B (x2 mirrored; Long; 90 Degrees)
-  * Octans Basic Solar Panel B (2x symmetry)
+  * Aquila Solar Panel (x2 symmetry; Type A)
 * Rotanev Size 2 Aeroshell A
 * Rotanev 25-A Control Block
 * Rotanev 25-A Crew Compartment
@@ -52,7 +52,7 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
 * Rotanev Size 2 Aeroshell B
 * Rotanev Size 1.5 Cap
 * Rotanev Radial RCS Block (2x Radially mounted about half way up)
-* Rotanev Fuel Tanks (2x Radially mounted towards the front)
+* Rotanev Fuel Tanks (x2 Radially mounted towards the front)
   * Rotanev Size 0.5 Nose Cone (Type B)
   * Rotanev Size 0.5 Fuel Tank A
   * Rotanev Size 0.5 Fuel Tank B
