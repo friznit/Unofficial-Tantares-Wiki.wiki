@@ -3,7 +3,7 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
 ![ISS Zvezda Zarya](https://user-images.githubusercontent.com/12999059/76792260-933c4500-67ba-11ea-834b-73a4d4aae6d8.png)
 
 **ISS Zarya Core Module**
-* Acquila 93-A Node
+* Aquila Size 0.5 Node
   * Octans Docking Port B (Female) (x2)
   * Acquila 93-A Node Cap (x3)
 * Eridani Size 1.5 to Size 0.5 Adapter
