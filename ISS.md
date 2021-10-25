@@ -12,7 +12,7 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
   * Aquila Low Gain Antenna B (x2; Short; 90 Degrees)
 * Aquila 18-B Crew Compartment (Type A)
   * Aquila Radial Fuel Tank B (x4 Box; Default Style)
-  * Eridani Solar Array (x2 Type B)
+  * Aquila Solar Array (x2 Type B)
   * Andromeda Sphere Fuel Tank A (x4 top; x6 bottom)
 * Aquila 18-B Crew Compartment (Type B)
   * Aquila Radial Fuel Tank B (x4 Short Radiator; Overhang Style)
@@ -39,6 +39,8 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
 * Eridani Size 2 to Size 1.5 Adapter
 * Eridani 25-A Crew Compartment
   * Eridani Low Gain Antenna A (x5)
-  * Eridani S5.79 Rocket Engine (x2)
-  * Eridani High Gain Antenna
+  * Eridani Linear RCS A (x4)
+  * Eridani Linear RCS B (x2)
+* Eridani S5.79 Rocket Engine (x2)
+* Eridani High Gain Antenna
 * Octans Docking Port B (Female)
