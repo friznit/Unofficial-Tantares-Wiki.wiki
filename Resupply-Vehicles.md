@@ -4,21 +4,20 @@ Transportniy Korabl Snabzheniya (Transport Supply Craft) was designed for both c
 ![image](https://user-images.githubusercontent.com/12999059/76262520-7781ed80-6254-11ea-95a7-539e0902b414.png)
 
 **FGB Tug**
-* Sargas 18-B Control Block B
-* Sargas Size 1.5 Docking Ring B
-* Aquila 18-B2 Crew Compartment B
-  * Octans MOE 3B RCS (in 2x symmetry)
-  * Tantares RD-0225R "Kjele" Rocket Engine (in 2x symmetry)
-  * Aquila RFT-D2 Fuel Tank (2x mirrored; Alternate config)
-  * Aquila FT-D2 Fuel Tank (2x mirrored)
-  * Octans Whip Antenna A (x2 mirrored)
-  * Cursa Solar Array B (in 2x symmetry)
+* Sargas 18-A Control Block (Type B)
+* Sargas Size 1.5 Decoupler
+* Aquila 18-B Crew Compartment (Type B)
+  * Octans RCS 3B (2x symmetry)
+  * Tantares RD-0225R "Kjele" Rocket Engine (2x symmetry)
+  * Aquila Radial Fuel Tank (x4 symmetry; Short Radiator; Default (Overhang) style)
+  * Aquila Low Gain Antenna B (x2 mirrored; Long; 90 Degrees)
+  * Octans Basic Solar Panel B (2x symmetry)
 * Aquila Size 2 to Size 1.5 Adapter
-* Aquila ACU-25 Autonomous Control Unit
+* Aquila 25-A Control Block
+  * Octans RCS 3B (2x symmetry)
 * Aquila Size 2 to Size 0.5 Adapter
-* Octans Size 0.5 Docking Port B
-  * Octans MOE 3B RCS (in 2x symmetry)
-  * Atria Active & Passive Antennae
+* Octans Size 0.5 Docking Port A (Male) (Type B)
+  * Atria Active & Passive Antennae (Extending)
 
 **TKS**
 
