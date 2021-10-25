@@ -33,31 +33,32 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
   * Tantares RD-170 Rocket Engine (Shroud config)
 
 **Polyus Spacecraft**
-* Zarya FGB
-  * Sargas 18-B Control Block B
-  * Sargas Size 1.5 Docking Ring B
-  * Aquila 18-B2 Crew Compartment B
-  * Tantares RD-0255R Rocket Engines (in 2x Symmetry)
-  * Aquila RFT-D2 Fuel Tank (two pairs in 2x symmetry)
-  * Cursa Solar Array B (in 2x Symmetry)
-  * Aquila Size 2 to Size 1.5 Adapter
-  * Aquila ACU-25 Autonomous Control Block
-* Habitation Segment
-  * Rotanev 25A "Spordress" Control Block
-  * Rotanev 25-A1 Crew Compartment A
-  * Rotanev 25-A2 Crew Compartment B
-  * Rotanev Size 2 Battery Module A
-  * Rotanev Size 2 Structural Fuselage B
-  * Rotanev Size 2 Battery Module B
-  * Rotanev Size 2 Aeroshell B
-  * Rotanev Size 1.5 Structural Cap
-  * Rotanev RCS Block B (2x Radially mounted about half way up)
-  * Rotanev Fuel Tanks (2x Radially mounted towards the front)
-    * Rotanev Size 0.5 Nose Cone B
-    * Rotanev Size 0.5 Fuel Tank B
-    * Rotanev Size 0.5 Fuel Tank B
-    * Rotanev Size 0.5 Structural Cap
-  * RCS, Antennae and other greebles placed as desired
+* FGB
+* Sargas 18-A Control Block (Type B)
+* Sargas Size 1.5 Decoupler
+* Aquila 18-B Crew Compartment (Type B)
+  * Octans RCS 3B (2x symmetry)
+  * Tantares RD-0225R "Kjele" Rocket Engine (2x symmetry)
+  * Aquila Radial Fuel Tank (x4 symmetry; Short Radiator; Default (Overhang) style)
+  * Aquila Low Gain Antenna B (x2 mirrored; Long; 90 Degrees)
+  * Octans Basic Solar Panel B (2x symmetry)
+* Rotanev Size 2 Aeroshell A
+* Rotanev 25-A Control Block
+* Rotanev 25-A Crew Compartment
+* Rotanev Size 2 Battery A
+* Rotanev Size 2 Fuselage (Length 2; Default)
+* Rotanev Size 2 Fuselage (Length 2; Plain)
+* Rotanev Size 2 Service Bay
+* Rotanev Size 2 Battery B
+* Rotanev Size 2 Aeroshell B
+* Rotanev Size 1.5 Cap
+* Rotanev Radial RCS Block (2x Radially mounted about half way up)
+* Rotanev Fuel Tanks (2x Radially mounted towards the front)
+  * Rotanev Size 0.5 Nose Cone (Type B)
+  * Rotanev Size 0.5 Fuel Tank A
+  * Rotanev Size 0.5 Fuel Tank B
+  * Rotanev Size 0.5 Fuel Tank B
+  * Rotanev Size 0.5 Cap
 
 ![front_ Energia-Polyus _3](https://user-images.githubusercontent.com/12999059/110822551-1470cf80-8289-11eb-93c8-e82988e2ffc7.png)
 
