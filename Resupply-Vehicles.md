@@ -40,12 +40,12 @@ Progress expendable cargo craft is derived from the Soyuz spacecraft and launche
 ![Progress 7K-TG](https://user-images.githubusercontent.com/12999059/76124128-ead7f500-5ff1-11ea-8eae-4e176ff9fda0.png)
 
 From top to bottom:
-* Octans Size 0.5 Docking Port A (Male)
-* Hamal 12-B Orbital Module (Type A Config)
+* Octans Size 0.5 Docking Port A (Male) (Type A)
+* Hamal 12-B Orbital Module (Type A)
   * Atria-Octans Basic High Gain Antenna
-  * Atria Active & Passive Antennae
+  * Atria Active & Passive Folding Antennae
   * Octans Basic Linear RCS Port C (in 2x symmetry)
-* Hamal 12-A Control Block (Type A Config)
+* Hamal 12-A Control Block (Type A)
 * Hamal Size 1 Gyroscope
   * Octans Basic Linear RCS Ports ports placed on the gyro:
     * Type B in 2x symmetry on cardinal axes
@@ -54,7 +54,7 @@ From top to bottom:
 * Hamal Size 1 Fuel Tank
   * Octans Whip Antenna B (in 2x symmetry)
 * Tantares S5.35 "Rullekasse" Propulsion Unit
-  * Atria I-B2 Passive Antennae
+  * Atria High Gain Fixed Antenna
 
 **Progress-M**
 
