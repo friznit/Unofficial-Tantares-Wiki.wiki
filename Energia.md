@@ -33,7 +33,6 @@ Energia was also used to lift the first and only Buran space shuttle into orbit 
   * Tantares RD-170 Rocket Engine (Shroud config)
 
 **Polyus Spacecraft**
-* FGB
 * Sargas 18-A Control Block (Type B)
 * Sargas Size 1.5 Decoupler
 * Aquila 18-B Crew Compartment (Type B)
