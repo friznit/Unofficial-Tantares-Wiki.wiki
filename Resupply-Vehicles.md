@@ -21,16 +21,15 @@ Transportniy Korabl Snabzheniya (Transport Supply Craft) was designed for both c
 
 **TKS**
 
-TKS is an FGB tug with the Sargas control core replaced by a VA return capsule.
+TKS is an FGB tug with the Sargas control block replaced by a VA return capsule.
 
 ![front_TKS_1](https://user-images.githubusercontent.com/12999059/76124172-093df080-5ff2-11ea-8557-dee3db2f1fb5.png)
 
 * Alnair 62-A Control Block
-* Alnair 11D442 Thruster Block
+* Alnair 11D841 Rocket Engine
 * Alnair Size 0.5 Parachute
 * Alnair 18-A Crew Capsule
 * Alnair Size 1.5 Heatshield
-* Sargas Size 1.5 Docking Ring B
 * Remainder of FGB as above
 
 ### Progress
