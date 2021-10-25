@@ -6,38 +6,39 @@ The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby 
 * Aquila Size 0.5 Node
   * Octans Size 0.5 Docking Port A (Female) (x2 Type B)
   * Aquila Size 0.5 Node Cap (x3)
-* Eridani Size 1.5 to Size 0.5 Adapter
-* Cervantes Gyrodyne (x2)
-  * Octans MOE 4B RCS (x2)
-* Aquila 18-B1 Crew Compartment A
-  * Acquila AR-1 Active Radiator Panel (x2)
-  * Eridani Solar Array A2 (x2)
-  * Acquila RFT-D2 Fuel Tank (x4 Default Config)
-* Acquila 18-B2 Crew Compartment B
-  * Acquila AR-2 Active Radiator Panel (x2)
-  * Acquila RFT-D2 Fuel Tank (x4 Alternate Config)
-  * Octans MOE 4B RCS (x2)
-  * Andromeda Small Monoprop Tank (x8)
-  * LV-1R "Spider" Liquid Fuel Engines (x6)
-* Acquila Size 2 to Size 1.5 Adapter
-* Acquila ACU25 Control Block
-* Acquila Size 2 to Size 1.5 Adapter
-* Octans Docking Port B (Male)
-  * Octans High Gain Antenna B (x2)
+  * Aquila Radial RCS Block (x2 symmetry; 3 Directional Alternate)
+* Eridani Size 1.5 Node Adapter
+  * Cervantes Surface Mounted Gyrodyne
+  * Aquila Low Gain Antenna B (x2; Short; 90 Degrees)
+* Aquila 18-B Crew Compartment (Type A)
+  * Aquila Radial Fuel Tank B (x4 Box; Default Style)
+  * Eridani Solar Array (x2 Type B)
+  * Andromeda Sphere Fuel Tank A (x4 top; x6 bottom)
+* Aquila 18-B Crew Compartment (Type B)
+  * Aquila Radial Fuel Tank B (x4 Short Radiator; Overhang Style)
+  * Aquila Active Radiator B (x2 Type B)
+  * Aquila Radial RCS Block (x2 symmetry; 2 Directional Alternate)
+  * Aquila Sphere Fuel Tank (x6)
+  * Aquila Low Gain Antenna B (x2)
+  * Tantares S5.422 Rocket Engines (x2)
+* Aquila Size 2 to Size 1.5 Adapter
+* Aquila 25-A Control Block
+* Aquila Size 2 to Size 0.5 Adapter (Length 2)
+* Octans Size 0.5 Docking Port A (Male) (Type B)
+  * Atria High Gain Fixed Antenna B (x2)
+  * Aquila Low Gain Antenna B (Short)
 
 **ISS Zvezda**
 * Eridani Size 0.5 Node
-  * Octans Docking Port B (Female) (x3)
-  * Acquila 93-A Node Cap (x2)
+  * Octans Size 0.5 Docking Port A (Female) (x3)
+  * Acquila Size 0.5 Node Cap (x2)
   * Octans High Gain Antenna A (x2)
 * Eridani Size 1.5 to Size 0.5 Adapter
 * Eridani 18-A Crew Compartment
 * Eridani Solar Array B2 (x2)
 * Eridani Size 2 to Size 1.5 Adapter
 * Eridani 25-A Crew Compartment
-  * Eridani Low Gain Antenna A (x4)
-  * Eridani Linear RCS B (x2)
-  * Eridani Linear RCS A (x2)
+  * Eridani Low Gain Antenna A (x5)
   * Eridani S5.79 Rocket Engine (x2)
   * Eridani High Gain Antenna
 * Octans Docking Port B (Female)
