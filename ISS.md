@@ -1,6 +1,6 @@
-![ISS Zvezda Zarya](https://user-images.githubusercontent.com/12999059/76792260-933c4500-67ba-11ea-834b-73a4d4aae6d8.png)
-
 The ISS Zarya core module is an FGB, a derivative of the early LK-1 lunar flyby lander.  Meanwhile, the legacy of Almaz lives on in the ISS Zvezda Service Module.  Find a rough guide for building ISS using Benjee's Habtech2 mod on [ISS wiki here](https://github.com/friznit/Unofficial-BDB-Wiki/wiki/International-Space-Station).
+
+![ISS Zvezda Zarya](https://user-images.githubusercontent.com/12999059/76792260-933c4500-67ba-11ea-834b-73a4d4aae6d8.png)
 
 **ISS Zarya Core Module**
 
