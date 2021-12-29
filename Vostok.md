@@ -65,6 +65,6 @@ The 8K72K Vostok-K tapers in slightly towards the top of the core stage to match
 
 ![image](https://user-images.githubusercontent.com/12999059/76659732-0fdae380-656f-11ea-8bb0-fa1e4d207fe6.png)
 
-For a more accurate look, there is an optional rescale patch in GameData\TantaresLV\Patches\Soyuz_B9_Rescale (enabled by renaming .disabled to .cfg; note that B9 Partswitch and Module Manager are required).  This adds a switch to adjust the top diameter of the adapter parts to 1.5m.  There is also a thrust plate, decoupler and RD-110A engine in the same size to match.  The Vostok spacecraft itself needs to be tweakscaled up slightly to the same diameter.
+For a more accurate look, there is an optional rescale patch in GameData\TantaresLV\Parts\Soyuz\Soyuz_B9_Rescale (enabled by renaming .disabled to .cfg; note that B9 Partswitch and Module Manager are required).  This adds a switch to adjust the top diameter of the adapter parts to 1.5m.  There is also a thrust plate, decoupler and RD-110A engine in the same size to match.  The Vostok spacecraft itself needs to be tweakscaled up slightly to the same diameter.
 
 ![image](https://user-images.githubusercontent.com/12999059/76161452-a2245700-612b-11ea-959d-91ba790885e8.png)
