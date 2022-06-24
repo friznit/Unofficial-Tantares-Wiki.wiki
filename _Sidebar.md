@@ -8,6 +8,7 @@
 * [Zenit](Zenit)
 * [Energia](Energia)
 * [N1-L3](N1)
+* [Tsyklon](Tskylon)
 
 ### Space Stations
 - - - -
@@ -26,7 +27,6 @@
 ### Other (Non Tantares)
 - - - -
 * [Angara](Angara)
-* [R-36 Tsyklon & Dnepr](Tskylon)
 * [UR-100 Rokot & Strela](UR-100)
 * [Start](Start)
 
