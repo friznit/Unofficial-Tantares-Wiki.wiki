@@ -8,7 +8,7 @@
 * [Zenit](Zenit)
 * [Energia](Energia)
 * [N1-L3](N1)
-* [Tsyklon](Tskylon)
+* [Tsyklon](Tsyklon)
 
 ### Space Stations
 - - - -
